@@ -1,7 +1,7 @@
 ---
 title: Feelings Face Matcher
 description: Students identify a feeling from a facial expression and cartoon scene, then explain what likely caused that feeling, moving beyond simple naming toward reasoning about cause.
-image: /sims/feelings-face-matcher/feelings-face-matcher.png
+image: sims/feelings-face-matcher/feelings-face-matcher.png
 og:image: /sims/feelings-face-matcher/feelings-face-matcher.png
 twitter:image: /sims/feelings-face-matcher/feelings-face-matcher.png
 social:

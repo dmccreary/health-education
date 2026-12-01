@@ -1,7 +1,7 @@
 ---
 title: Be the Influence
 description: Students demonstrate understanding of how a personal healthy choice can model positive health behavior for others.
-image: /sims/be-the-influence-workflow/be-the-influence-workflow.png
+image: sims/be-the-influence-workflow/be-the-influence-workflow.png
 og:image: /sims/be-the-influence-workflow/be-the-influence-workflow.png
 twitter:image: /sims/be-the-influence-workflow/be-the-influence-workflow.png
 social:

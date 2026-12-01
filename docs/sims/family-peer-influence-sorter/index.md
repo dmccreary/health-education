@@ -1,7 +1,7 @@
 ---
 title: Family and Peer Influence Sorter
 description: Students analyze short scenarios and differentiate whether a decision is being influenced mainly by family, mainly by peers, or by both, and examine whether the influence pushes the decision toward or away from health.
-image: /sims/family-peer-influence-sorter/family-peer-influence-sorter.png
+image: sims/family-peer-influence-sorter/family-peer-influence-sorter.png
 og:image: /sims/family-peer-influence-sorter/family-peer-influence-sorter.png
 twitter:image: /sims/family-peer-influence-sorter/family-peer-influence-sorter.png
 social:

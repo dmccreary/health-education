@@ -1,7 +1,7 @@
 ---
 title: Health Practices Self-Check
 description: Students examine a set of everyday health-supporting practices across multiple health categories and identify which ones they already do well and which they might want to improve.
-image: /sims/health-practices-self-check/health-practices-self-check.png
+image: sims/health-practices-self-check/health-practices-self-check.png
 og:image: /sims/health-practices-self-check/health-practices-self-check.png
 twitter:image: /sims/health-practices-self-check/health-practices-self-check.png
 social:

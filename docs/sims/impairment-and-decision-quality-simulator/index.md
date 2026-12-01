@@ -1,7 +1,7 @@
 ---
 title: Impairment And Decision Quality Simulator
 description: Students evaluate realistic decision scenarios under
-image: /sims/impairment-and-decision-quality-simulator/impairment-and-decision-quality-simulator.png
+image: sims/impairment-and-decision-quality-simulator/impairment-and-decision-quality-simulator.png
 og:image: /sims/impairment-and-decision-quality-simulator/impairment-and-decision-quality-simulator.png
 twitter:image: /sims/impairment-and-decision-quality-simulator/impairment-and-decision-quality-simulator.png
 social:

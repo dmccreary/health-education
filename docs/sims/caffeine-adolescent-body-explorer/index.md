@@ -1,7 +1,7 @@
 ---
 title: Caffeine and the Adolescent Body Explorer
 description: Students explain how caffeine affects four body systems (nervous system, sleep, cardiovascular system, mood) differently in adolescents compared to adults.
-image: /sims/caffeine-adolescent-body-explorer/caffeine-adolescent-body-explorer.png
+image: sims/caffeine-adolescent-body-explorer/caffeine-adolescent-body-explorer.png
 og:image: /sims/caffeine-adolescent-body-explorer/caffeine-adolescent-body-explorer.png
 twitter:image: /sims/caffeine-adolescent-body-explorer/caffeine-adolescent-body-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: What Makes a Provider Culturally Safe?
 description: Students explain the specific practices that make a
-image: /sims/culturally-safe-provider-explorer/culturally-safe-provider-explorer.png
+image: sims/culturally-safe-provider-explorer/culturally-safe-provider-explorer.png
 og:image: /sims/culturally-safe-provider-explorer/culturally-safe-provider-explorer.png
 twitter:image: /sims/culturally-safe-provider-explorer/culturally-safe-provider-explorer.png
 social:

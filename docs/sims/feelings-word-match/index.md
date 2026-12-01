@@ -1,7 +1,7 @@
 ---
 title: Feelings Word Match
 description: Students expand their Emotions Vocabulary by matching feeling-word cards to picture cards showing a face with that expression.
-image: /sims/feelings-word-match/feelings-word-match.png
+image: sims/feelings-word-match/feelings-word-match.png
 og:image: /sims/feelings-word-match/feelings-word-match.png
 twitter:image: /sims/feelings-word-match/feelings-word-match.png
 social:

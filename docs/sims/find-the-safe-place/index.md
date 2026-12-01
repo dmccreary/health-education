@@ -1,7 +1,7 @@
 ---
 title: Find the Safe Place
 description: Students identify the correct safe place for a given type of school emergency, reinforcing the Safe Place concept alongside School Emergency.
-image: /sims/find-the-safe-place/find-the-safe-place.png
+image: sims/find-the-safe-place/find-the-safe-place.png
 og:image: /sims/find-the-safe-place/find-the-safe-place.png
 twitter:image: /sims/find-the-safe-place/find-the-safe-place.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Fitness Component Activity Sorter
 description: Students classify physical activities into the fitness component (cardiovascular endurance, muscular strength, flexibility, balance and coordination) each one primarily builds.
-image: /sims/fitness-component-activity-sorter/fitness-component-activity-sorter.png
+image: sims/fitness-component-activity-sorter/fitness-component-activity-sorter.png
 og:image: /sims/fitness-component-activity-sorter/fitness-component-activity-sorter.png
 twitter:image: /sims/fitness-component-activity-sorter/fitness-component-activity-sorter.png
 social:

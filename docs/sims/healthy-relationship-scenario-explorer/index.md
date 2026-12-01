@@ -1,7 +1,7 @@
 ---
 title: Healthy or Needs Help?
 description: Students describe the roles of family members and peers in healthy relationships by reading short scenarios and identifying the healthy relationship signs present.
-image: /sims/healthy-relationship-scenario-explorer/healthy-relationship-scenario-explorer.png
+image: sims/healthy-relationship-scenario-explorer/healthy-relationship-scenario-explorer.png
 og:image: /sims/healthy-relationship-scenario-explorer/healthy-relationship-scenario-explorer.png
 twitter:image: /sims/healthy-relationship-scenario-explorer/healthy-relationship-scenario-explorer.png
 social:

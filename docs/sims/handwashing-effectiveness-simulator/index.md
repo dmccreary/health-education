@@ -1,7 +1,7 @@
 ---
 title: Handwashing Effectiveness Simulator
 description: Students apply correct handwashing technique parameters (duration, soap use, coverage) and observe how each factor affects a simplified germ-removal outcome.
-image: /sims/handwashing-effectiveness-simulator/handwashing-effectiveness-simulator.png
+image: sims/handwashing-effectiveness-simulator/handwashing-effectiveness-simulator.png
 og:image: /sims/handwashing-effectiveness-simulator/handwashing-effectiveness-simulator.png
 twitter:image: /sims/handwashing-effectiveness-simulator/handwashing-effectiveness-simulator.png
 social:

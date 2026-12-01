@@ -1,7 +1,7 @@
 ---
 title: Build a Health Goal
 description: Students determine the components of a personal health-related goal by assembling a goal from a target behavior, a time frame, and a way to track progress.
-image: /sims/build-a-health-goal-microsim/build-a-health-goal-microsim.png
+image: sims/build-a-health-goal-microsim/build-a-health-goal-microsim.png
 og:image: /sims/build-a-health-goal-microsim/build-a-health-goal-microsim.png
 twitter:image: /sims/build-a-health-goal-microsim/build-a-health-goal-microsim.png
 social:

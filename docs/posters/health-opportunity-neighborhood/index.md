@@ -1,5 +1,5 @@
 ---
-title: Health Opportunity: What a Neighborhood Makes Easier or Harder
+title: "Health Opportunity: What a Neighborhood Makes Easier or Harder"
 description: Fifteen neighborhood features reveal how systems shape health opportunity without blaming residents.
 hide:
   - toc

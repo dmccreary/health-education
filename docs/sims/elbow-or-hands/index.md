@@ -1,7 +1,7 @@
 ---
 title: Elbow or Hands?
 description: Students distinguish helpful cough-covering behavior from unhelpful behavior by sorting illustrated scenario cards into two labeled bins, applying the Covering Coughs concept.
-image: /sims/elbow-or-hands/elbow-or-hands.png
+image: sims/elbow-or-hands/elbow-or-hands.png
 og:image: /sims/elbow-or-hands/elbow-or-hands.png
 twitter:image: /sims/elbow-or-hands/elbow-or-hands.png
 social:

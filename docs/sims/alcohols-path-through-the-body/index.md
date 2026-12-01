@@ -1,7 +1,7 @@
 ---
 title: Alcohol's Path Through The Body Interactive Diagram
 description: Students identify the body systems affected by alcohol and explain, in plain language, the specific effect on each system, with emphasis on how adolescent development changes the impact.
-image: /sims/alcohols-path-through-the-body/alcohols-path-through-the-body.png
+image: sims/alcohols-path-through-the-body/alcohols-path-through-the-body.png
 og:image: /sims/alcohols-path-through-the-body/alcohols-path-through-the-body.png
 twitter:image: /sims/alcohols-path-through-the-body/alcohols-path-through-the-body.png
 social:

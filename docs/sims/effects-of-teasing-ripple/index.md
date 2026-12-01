@@ -1,7 +1,7 @@
 ---
 title: How Teasing Can Ripple Through a Group
 description: Students examine how one instance of unwanted teasing can affect not only the person teased but also the feelings of others who witness it, distinguishing this from playful interaction that everyone enjoys.
-image: /sims/effects-of-teasing-ripple/effects-of-teasing-ripple.png
+image: sims/effects-of-teasing-ripple/effects-of-teasing-ripple.png
 og:image: /sims/effects-of-teasing-ripple/effects-of-teasing-ripple.png
 twitter:image: /sims/effects-of-teasing-ripple/effects-of-teasing-ripple.png
 social:

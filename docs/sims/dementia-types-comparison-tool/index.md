@@ -1,7 +1,7 @@
 ---
 title: Dementia Types Comparison Tool
 description: Students differentiate Alzheimer's disease, vascular
-image: /sims/dementia-types-comparison-tool/dementia-types-comparison-tool.png
+image: sims/dementia-types-comparison-tool/dementia-types-comparison-tool.png
 og:image: /sims/dementia-types-comparison-tool/dementia-types-comparison-tool.png
 twitter:image: /sims/dementia-types-comparison-tool/dementia-types-comparison-tool.png
 social:

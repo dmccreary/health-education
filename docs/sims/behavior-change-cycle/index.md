@@ -1,7 +1,7 @@
 ---
 title: The Behavior-Change Cycle
 description: Apply the four-step behavior-change cycle (evaluate
-image: /sims/behavior-change-cycle/behavior-change-cycle.png
+image: sims/behavior-change-cycle/behavior-change-cycle.png
 og:image: /sims/behavior-change-cycle/behavior-change-cycle.png
 twitter:image: /sims/behavior-change-cycle/behavior-change-cycle.png
 social:

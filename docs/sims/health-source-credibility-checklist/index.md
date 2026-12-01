@@ -1,7 +1,7 @@
 ---
 title: Health Source Credibility Checklist
 description: Students identify the five characteristics of a valid health information source (expertise-based, evidence-based, transparent funding, regularly updated, no product-selling conflict) and exemplify each with a realistic source type.
-image: /sims/health-source-credibility-checklist/health-source-credibility-checklist.png
+image: sims/health-source-credibility-checklist/health-source-credibility-checklist.png
 og:image: /sims/health-source-credibility-checklist/health-source-credibility-checklist.png
 twitter:image: /sims/health-source-credibility-checklist/health-source-credibility-checklist.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: I-Statement Builder
 description: Students practice constructing I-statements by assembling a feeling, a situation, and a request from a scenario prompt using the "I feel ___ when ___, because ___. Could you ___?" frame.
-image: /sims/i-statement-builder/i-statement-builder.png
+image: sims/i-statement-builder/i-statement-builder.png
 og:image: /sims/i-statement-builder/i-statement-builder.png
 twitter:image: /sims/i-statement-builder/i-statement-builder.png
 social:

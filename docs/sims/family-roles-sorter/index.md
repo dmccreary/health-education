@@ -1,7 +1,7 @@
 ---
 title: Who Does What in a Family
 description: Students describe the roles of family members in healthy relationships by matching everyday family actions to the role category they represent.
-image: /sims/family-roles-sorter/family-roles-sorter.png
+image: sims/family-roles-sorter/family-roles-sorter.png
 og:image: /sims/family-roles-sorter/family-roles-sorter.png
 twitter:image: /sims/family-roles-sorter/family-roles-sorter.png
 social:

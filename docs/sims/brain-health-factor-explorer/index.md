@@ -1,7 +1,7 @@
 ---
 title: Brain Health Factor Explorer
 description: Students explain how five modifiable factors (physical
-image: /sims/brain-health-factor-explorer/brain-health-factor-explorer.png
+image: sims/brain-health-factor-explorer/brain-health-factor-explorer.png
 og:image: /sims/brain-health-factor-explorer/brain-health-factor-explorer.png
 twitter:image: /sims/brain-health-factor-explorer/brain-health-factor-explorer.png
 social:

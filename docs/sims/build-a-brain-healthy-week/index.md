@@ -1,7 +1,7 @@
 ---
 title: Build a Brain-Healthy Week
 description: Students apply the five brain-healthy habit categories to build a realistic weekly schedule and observe a simplified brain-health indicator respond to their choices.
-image: /sims/build-a-brain-healthy-week/build-a-brain-healthy-week.png
+image: sims/build-a-brain-healthy-week/build-a-brain-healthy-week.png
 og:image: /sims/build-a-brain-healthy-week/build-a-brain-healthy-week.png
 twitter:image: /sims/build-a-brain-healthy-week/build-a-brain-healthy-week.png
 social:

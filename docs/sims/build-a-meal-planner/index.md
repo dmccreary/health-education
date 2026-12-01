@@ -1,7 +1,7 @@
 ---
 title: Build-A-Meal Planner
 description: Students design a nutritious meal by selecting one item from each food category and a drink, then receive feedback on whether their plan is balanced.
-image: /sims/build-a-meal-planner/build-a-meal-planner.png
+image: sims/build-a-meal-planner/build-a-meal-planner.png
 og:image: /sims/build-a-meal-planner/build-a-meal-planner.png
 twitter:image: /sims/build-a-meal-planner/build-a-meal-planner.png
 social:

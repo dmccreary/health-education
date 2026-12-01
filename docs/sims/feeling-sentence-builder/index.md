@@ -1,7 +1,7 @@
 ---
 title: Feeling Sentence Builder
 description: Students practice communicating a feeling in a healthy way by assembling an "I feel ___ because ___" sentence from word/picture tiles for a given scenario.
-image: /sims/feeling-sentence-builder/feeling-sentence-builder.png
+image: sims/feeling-sentence-builder/feeling-sentence-builder.png
 og:image: /sims/feeling-sentence-builder/feeling-sentence-builder.png
 twitter:image: /sims/feeling-sentence-builder/feeling-sentence-builder.png
 social:

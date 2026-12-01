@@ -1,5 +1,5 @@
 ---
-title: Growing Up: Everyone's Timeline Is Different
+title: "Growing Up: Everyone's Timeline Is Different"
 description: Ten non-anatomical moments normalize varied growth timing, mixed feelings, privacy, and trusted support.
 hide:
   - toc

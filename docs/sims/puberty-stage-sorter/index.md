@@ -1,6 +1,6 @@
 ---
 title: Sort the Stage
-description: Students recognize the general stages of puberty by sorting plain, non-anatomical statements into the correct simplified stage: Before Changes Start, Changes Beginning, or Changes Continuing.
+description: "Students recognize the general stages of puberty by sorting plain, non-anatomical statements into the correct simplified stage: Before Changes Start, Changes Beginning, or Changes Continuing."
 status: scaffold
 library: p5.js
 bloom_level: Understand (L2)

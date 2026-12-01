@@ -1,7 +1,7 @@
 ---
 title: Coping Strategies Around the World
 description: Students describe a range of coping strategies, including cultural practices such as storytelling and ceremony, and explain how each one helps a person feel calmer or more supported.
-image: /sims/coping-strategies-map/coping-strategies-map.png
+image: sims/coping-strategies-map/coping-strategies-map.png
 og:image: /sims/coping-strategies-map/coping-strategies-map.png
 twitter:image: /sims/coping-strategies-map/coping-strategies-map.png
 social:

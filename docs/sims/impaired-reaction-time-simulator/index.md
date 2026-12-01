@@ -1,7 +1,7 @@
 ---
 title: Impaired Reaction Time Simulator
 description: Students analyze how increasing impairment levels affect stopping distance by comparing reaction time and total stopping distance at several illustrative impairment levels, differentiating how much distance is added at each stage.
-image: /sims/impaired-reaction-time-simulator/impaired-reaction-time-simulator.png
+image: sims/impaired-reaction-time-simulator/impaired-reaction-time-simulator.png
 og:image: /sims/impaired-reaction-time-simulator/impaired-reaction-time-simulator.png
 twitter:image: /sims/impaired-reaction-time-simulator/impaired-reaction-time-simulator.png
 social:

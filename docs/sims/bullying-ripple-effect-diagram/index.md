@@ -1,7 +1,7 @@
 ---
 title: The Ripple Effect
 description: Students explain how teasing, exclusion, or bullying affects individuals and the community by exploring an infographic showing effects that ripple outward from one person to the whole classroom.
-image: /sims/bullying-ripple-effect-diagram/bullying-ripple-effect-diagram.png
+image: sims/bullying-ripple-effect-diagram/bullying-ripple-effect-diagram.png
 og:image: /sims/bullying-ripple-effect-diagram/bullying-ripple-effect-diagram.png
 twitter:image: /sims/bullying-ripple-effect-diagram/bullying-ripple-effect-diagram.png
 social:

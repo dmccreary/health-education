@@ -1,7 +1,7 @@
 ---
 title: Is This a Health Decision?
 description: Students recognize when a health-related decision is needed by classifying everyday moments as "health decision" or "not a health decision," supporting benchmark 0.7.5.1.
-image: /sims/is-this-a-health-decision/is-this-a-health-decision.png
+image: sims/is-this-a-health-decision/is-this-a-health-decision.png
 og:image: /sims/is-this-a-health-decision/is-this-a-health-decision.png
 twitter:image: /sims/is-this-a-health-decision/is-this-a-health-decision.png
 social:

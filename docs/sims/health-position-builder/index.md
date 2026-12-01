@@ -1,7 +1,7 @@
 ---
 title: Health Position Builder
 description: Students construct a complete health position by assembling a claim, matching evidence, and connecting reasoning from provided research snippets on a sample health topic.
-image: /sims/health-position-builder/health-position-builder.png
+image: sims/health-position-builder/health-position-builder.png
 og:image: /sims/health-position-builder/health-position-builder.png
 twitter:image: /sims/health-position-builder/health-position-builder.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Genuine Yes or Reluctant Compliance?
 description: Students analyze short described interactions (verbal response, body language, tone, and context together) and
-image: /sims/genuine-consent-signal-sorter/genuine-consent-signal-sorter.png
+image: sims/genuine-consent-signal-sorter/genuine-consent-signal-sorter.png
 og:image: /sims/genuine-consent-signal-sorter/genuine-consent-signal-sorter.png
 twitter:image: /sims/genuine-consent-signal-sorter/genuine-consent-signal-sorter.png
 social:

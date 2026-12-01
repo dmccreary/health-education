@@ -1,7 +1,7 @@
 ---
 title: Dietary Guidelines Comparison Explorer
 description: Students analyze three real dietary guideline systems (USDA MyPlate, Canada's Food Guide, a traditional Indigenous seasonal food system) to differentiate shared nutritional principles from culturally specific presentation choices.
-image: /sims/dietary-guidelines-comparison-explorer/dietary-guidelines-comparison-explorer.png
+image: sims/dietary-guidelines-comparison-explorer/dietary-guidelines-comparison-explorer.png
 og:image: /sims/dietary-guidelines-comparison-explorer/dietary-guidelines-comparison-explorer.png
 twitter:image: /sims/dietary-guidelines-comparison-explorer/dietary-guidelines-comparison-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Lockdown and Evacuation Sequence Trainer
 description: Students classify standard procedural actions as
-image: /sims/lockdown-evacuation-sequence-trainer/lockdown-evacuation-sequence-trainer.png
+image: sims/lockdown-evacuation-sequence-trainer/lockdown-evacuation-sequence-trainer.png
 og:image: /sims/lockdown-evacuation-sequence-trainer/lockdown-evacuation-sequence-trainer.png
 twitter:image: /sims/lockdown-evacuation-sequence-trainer/lockdown-evacuation-sequence-trainer.png
 social:

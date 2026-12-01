@@ -1,7 +1,7 @@
 ---
 title: Influence Spotter Scenario Challenge
 description: Students examine 10 short scenarios and classify the primary source of health influence at work (Social Norm, Public Health Policy, Family/Culture, Peer, or Media), distinguishing between influences that can look similar on the surface.
-image: /sims/influence-spotter-scenario-challenge/influence-spotter-scenario-challenge.png
+image: sims/influence-spotter-scenario-challenge/influence-spotter-scenario-challenge.png
 og:image: /sims/influence-spotter-scenario-challenge/influence-spotter-scenario-challenge.png
 twitter:image: /sims/influence-spotter-scenario-challenge/influence-spotter-scenario-challenge.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Everyday Consent Moments Card Sort
 description: Students apply the concept of ongoing consent by sorting everyday relationship moments into "Consent Respected" and "Consent Skipped" categories across family, friend, and romantic contexts.
-image: /sims/everyday-consent-moments-card-sort/everyday-consent-moments-card-sort.png
+image: sims/everyday-consent-moments-card-sort/everyday-consent-moments-card-sort.png
 og:image: /sims/everyday-consent-moments-card-sort/everyday-consent-moments-card-sort.png
 twitter:image: /sims/everyday-consent-moments-card-sort/everyday-consent-moments-card-sort.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Comparing Media Portrayals of Mental Health
 description: Students evaluate short, fictional media description pairs (one harmful, one accurate/positive) portraying the same mental health topic and judge which elements support or undermine stigma reduction.
-image: /sims/comparing-media-portrayals-mental-health/comparing-media-portrayals-mental-health.png
+image: sims/comparing-media-portrayals-mental-health/comparing-media-portrayals-mental-health.png
 og:image: /sims/comparing-media-portrayals-mental-health/comparing-media-portrayals-mental-health.png
 twitter:image: /sims/comparing-media-portrayals-mental-health/comparing-media-portrayals-mental-health.png
 social:

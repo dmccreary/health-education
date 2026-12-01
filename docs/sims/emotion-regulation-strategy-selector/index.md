@@ -1,7 +1,7 @@
 ---
 title: Emotion Regulation Strategy Selector
 description: Students apply the most appropriate emotion management
-image: /sims/emotion-regulation-strategy-selector/emotion-regulation-strategy-selector.png
+image: sims/emotion-regulation-strategy-selector/emotion-regulation-strategy-selector.png
 og:image: /sims/emotion-regulation-strategy-selector/emotion-regulation-strategy-selector.png
 twitter:image: /sims/emotion-regulation-strategy-selector/emotion-regulation-strategy-selector.png
 social:

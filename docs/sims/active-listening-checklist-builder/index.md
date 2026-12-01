@@ -1,7 +1,7 @@
 ---
 title: Active Listening Checklist Builder
 description: Students demonstrate active listening behaviors by selecting the actions an active listener would take during a short animated conversation scenario.
-image: /sims/active-listening-checklist-builder/active-listening-checklist-builder.png
+image: sims/active-listening-checklist-builder/active-listening-checklist-builder.png
 og:image: /sims/active-listening-checklist-builder/active-listening-checklist-builder.png
 twitter:image: /sims/active-listening-checklist-builder/active-listening-checklist-builder.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Depression Symptom and Cause Explorer
 description: Students classify a set of realistic scenario
-image: /sims/depression-symptom-cause-explorer/depression-symptom-cause-explorer.png
+image: sims/depression-symptom-cause-explorer/depression-symptom-cause-explorer.png
 og:image: /sims/depression-symptom-cause-explorer/depression-symptom-cause-explorer.png
 twitter:image: /sims/depression-symptom-cause-explorer/depression-symptom-cause-explorer.png
 social:

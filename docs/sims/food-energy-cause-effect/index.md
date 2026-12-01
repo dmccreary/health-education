@@ -1,7 +1,7 @@
 ---
 title: Where Does Your Energy Come From?
 description: Students explain the cause-and-effect relationship between eating food and having energy to grow, move, and think, using a step-through scenario of a school day.
-image: /sims/food-energy-cause-effect/food-energy-cause-effect.png
+image: sims/food-energy-cause-effect/food-energy-cause-effect.png
 og:image: /sims/food-energy-cause-effect/food-energy-cause-effect.png
 twitter:image: /sims/food-energy-cause-effect/food-energy-cause-effect.png
 social:

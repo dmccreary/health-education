@@ -1,7 +1,7 @@
 ---
 title: Families Come in Many Shapes
 description: Students recognize that families come in a variety of structures and that every structure shown is a healthy, real family, connecting Family to Family Structure.
-image: /sims/family-shapes-gallery/family-shapes-gallery.png
+image: sims/family-shapes-gallery/family-shapes-gallery.png
 og:image: /sims/family-shapes-gallery/family-shapes-gallery.png
 twitter:image: /sims/family-shapes-gallery/family-shapes-gallery.png
 social:

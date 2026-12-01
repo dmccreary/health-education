@@ -1,7 +1,7 @@
 ---
 title: Dress for the Weather
 description: Students apply knowledge of weather conditions by dressing a character correctly for four different weather scenes (sunny/hot, cold/dry, rainy, windy).
-image: /sims/dress-for-weather-game/dress-for-weather-game.png
+image: sims/dress-for-weather-game/dress-for-weather-game.png
 og:image: /sims/dress-for-weather-game/dress-for-weather-game.png
 twitter:image: /sims/dress-for-weather-game/dress-for-weather-game.png
 social:

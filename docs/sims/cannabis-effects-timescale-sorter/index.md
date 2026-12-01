@@ -1,7 +1,7 @@
 ---
 title: Cannabis Effects By Timescale Sorter
 description: Classify documented cannabis effects into short-term
-image: /sims/cannabis-effects-timescale-sorter/cannabis-effects-timescale-sorter.png
+image: sims/cannabis-effects-timescale-sorter/cannabis-effects-timescale-sorter.png
 og:image: /sims/cannabis-effects-timescale-sorter/cannabis-effects-timescale-sorter.png
 twitter:image: /sims/cannabis-effects-timescale-sorter/cannabis-effects-timescale-sorter.png
 social:

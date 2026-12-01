@@ -1,7 +1,7 @@
 ---
 title: Heimlich Maneuver Step Sequencer
 description: Students apply the correct sequence of steps for recognizing choking and performing the Heimlich maneuver by arranging steps in order and stepping through a worked scenario.
-image: /sims/heimlich-maneuver-step-sequencer/heimlich-maneuver-step-sequencer.png
+image: sims/heimlich-maneuver-step-sequencer/heimlich-maneuver-step-sequencer.png
 og:image: /sims/heimlich-maneuver-step-sequencer/heimlich-maneuver-step-sequencer.png
 twitter:image: /sims/heimlich-maneuver-step-sequencer/heimlich-maneuver-step-sequencer.png
 social:

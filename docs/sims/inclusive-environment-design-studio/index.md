@@ -1,7 +1,7 @@
 ---
 title: Inclusive Environment Design Studio
 description: Students design a set of concrete policy, physical
-image: /sims/inclusive-environment-design-studio/inclusive-environment-design-studio.png
+image: sims/inclusive-environment-design-studio/inclusive-environment-design-studio.png
 og:image: /sims/inclusive-environment-design-studio/inclusive-environment-design-studio.png
 twitter:image: /sims/inclusive-environment-design-studio/inclusive-environment-design-studio.png
 social:

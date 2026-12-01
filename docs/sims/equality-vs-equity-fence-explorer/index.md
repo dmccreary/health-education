@@ -1,7 +1,7 @@
 ---
 title: Equality vs. Equity Fence Explorer
 description: Students explain the difference between equality and equity by adjusting boxes given to three students of different heights standing behind a fence and observing who can see over it.
-image: /sims/equality-vs-equity-fence-explorer/equality-vs-equity-fence-explorer.png
+image: sims/equality-vs-equity-fence-explorer/equality-vs-equity-fence-explorer.png
 og:image: /sims/equality-vs-equity-fence-explorer/equality-vs-equity-fence-explorer.png
 twitter:image: /sims/equality-vs-equity-fence-explorer/equality-vs-equity-fence-explorer.png
 social:

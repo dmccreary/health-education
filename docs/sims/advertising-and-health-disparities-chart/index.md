@@ -1,7 +1,7 @@
 ---
 title: Advertising Targeting And Health Outcome Disparities Chart
 description: Students assess and critique the documented connection between targeted advertising practices and substance-related health outcome disparities across three case examples, justifying why the disparity reflects a systems-level marketing pattern rather than a characteristic of the affected community.
-image: /sims/advertising-and-health-disparities-chart/advertising-and-health-disparities-chart.png
+image: sims/advertising-and-health-disparities-chart/advertising-and-health-disparities-chart.png
 og:image: /sims/advertising-and-health-disparities-chart/advertising-and-health-disparities-chart.png
 twitter:image: /sims/advertising-and-health-disparities-chart/advertising-and-health-disparities-chart.png
 social:

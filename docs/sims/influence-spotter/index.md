@@ -1,7 +1,7 @@
 ---
 title: Positive or Negative Influence?
 description: Students distinguish which people or situations positively or negatively influence a health practice or behavior, using short, everyday examples.
-image: /sims/influence-spotter/influence-spotter.png
+image: sims/influence-spotter/influence-spotter.png
 og:image: /sims/influence-spotter/influence-spotter.png
 twitter:image: /sims/influence-spotter/influence-spotter.png
 social:

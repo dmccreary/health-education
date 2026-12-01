@@ -1,7 +1,7 @@
 ---
 title: Evaluate the Campaign MicroSim
 description: Students critique short, realistic descriptions of
-image: /sims/evaluate-the-campaign-microsim/evaluate-the-campaign-microsim.png
+image: sims/evaluate-the-campaign-microsim/evaluate-the-campaign-microsim.png
 og:image: /sims/evaluate-the-campaign-microsim/evaluate-the-campaign-microsim.png
 twitter:image: /sims/evaluate-the-campaign-microsim/evaluate-the-campaign-microsim.png
 social:

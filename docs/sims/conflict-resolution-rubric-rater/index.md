@@ -1,7 +1,7 @@
 ---
 title: Conflict-Resolution Skill Rubric Rater
 description: Evaluate a scripted conflict-resolution dialogue
-image: /sims/conflict-resolution-rubric-rater/conflict-resolution-rubric-rater.png
+image: sims/conflict-resolution-rubric-rater/conflict-resolution-rubric-rater.png
 og:image: /sims/conflict-resolution-rubric-rater/conflict-resolution-rubric-rater.png
 twitter:image: /sims/conflict-resolution-rubric-rater/conflict-resolution-rubric-rater.png
 social:

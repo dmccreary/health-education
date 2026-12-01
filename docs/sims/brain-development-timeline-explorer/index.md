@@ -1,7 +1,7 @@
 ---
 title: Brain Development Timeline Explorer
 description: Students explain that different brain regions mature at different rates, and describe why the mismatch between an early-maturing reward system and a late-maturing prefrontal cortex makes the adolescent brain more vulnerable to substance effects.
-image: /sims/brain-development-timeline-explorer/brain-development-timeline-explorer.png
+image: sims/brain-development-timeline-explorer/brain-development-timeline-explorer.png
 og:image: /sims/brain-development-timeline-explorer/brain-development-timeline-explorer.png
 twitter:image: /sims/brain-development-timeline-explorer/brain-development-timeline-explorer.png
 social:

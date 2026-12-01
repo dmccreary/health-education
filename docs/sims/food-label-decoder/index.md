@@ -1,7 +1,7 @@
 ---
 title: Food Label Decoder
 description: An interactive MicroSim for Food Label Decoder.
-image: /sims/food-label-decoder/food-label-decoder.png
+image: sims/food-label-decoder/food-label-decoder.png
 og:image: /sims/food-label-decoder/food-label-decoder.png
 twitter:image: /sims/food-label-decoder/food-label-decoder.png
 social:

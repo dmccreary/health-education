@@ -1,7 +1,7 @@
 ---
 title: Kitchen Safety Hotspot Explorer
 description: Students evaluate a kitchen scene, identify unsafe food handling practices in progress, and judge what safer alternative should replace each one.
-image: /sims/kitchen-safety-hotspot-explorer/kitchen-safety-hotspot-explorer.png
+image: sims/kitchen-safety-hotspot-explorer/kitchen-safety-hotspot-explorer.png
 og:image: /sims/kitchen-safety-hotspot-explorer/kitchen-safety-hotspot-explorer.png
 twitter:image: /sims/kitchen-safety-hotspot-explorer/kitchen-safety-hotspot-explorer.png
 social:

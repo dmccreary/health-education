@@ -1,7 +1,7 @@
 ---
 title: Fire Drill Steps Walkthrough
 description: Students explain the steps of a school fire drill in order, using a step-through walkthrough with concrete classroom scenes at each stage.
-image: /sims/fire-drill-steps-walkthrough/fire-drill-steps-walkthrough.png
+image: sims/fire-drill-steps-walkthrough/fire-drill-steps-walkthrough.png
 og:image: /sims/fire-drill-steps-walkthrough/fire-drill-steps-walkthrough.png
 twitter:image: /sims/fire-drill-steps-walkthrough/fire-drill-steps-walkthrough.png
 social:

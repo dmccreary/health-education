@@ -1,7 +1,7 @@
 ---
 title: Following the Drill Away From Your Classroom
 description: Students apply the correct safety-drill actions in different school locations away from their classroom teacher.
-image: /sims/away-from-classroom-drill-sim/away-from-classroom-drill-sim.png
+image: sims/away-from-classroom-drill-sim/away-from-classroom-drill-sim.png
 og:image: /sims/away-from-classroom-drill-sim/away-from-classroom-drill-sim.png
 twitter:image: /sims/away-from-classroom-drill-sim/away-from-classroom-drill-sim.png
 social:

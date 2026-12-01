@@ -1,7 +1,7 @@
 ---
 title: Community Helpers Keep Us Safe
 description: Students identify community helpers and the safety practice each one supports, reinforcing the Community Safety Practice concept.
-image: /sims/community-helpers-keep-us-safe/community-helpers-keep-us-safe.png
+image: sims/community-helpers-keep-us-safe/community-helpers-keep-us-safe.png
 og:image: /sims/community-helpers-keep-us-safe/community-helpers-keep-us-safe.png
 twitter:image: /sims/community-helpers-keep-us-safe/community-helpers-keep-us-safe.png
 social:

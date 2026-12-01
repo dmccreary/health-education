@@ -1,7 +1,7 @@
 ---
 title: Audience Fit Matcher
 description: Students judge which version of a health message best fits a given audience, and justify why the wording and format matter.
-image: /sims/audience-fit-matcher/audience-fit-matcher.png
+image: sims/audience-fit-matcher/audience-fit-matcher.png
 og:image: /sims/audience-fit-matcher/audience-fit-matcher.png
 twitter:image: /sims/audience-fit-matcher/audience-fit-matcher.png
 social:

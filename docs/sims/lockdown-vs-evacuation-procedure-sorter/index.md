@@ -1,7 +1,7 @@
 ---
 title: Lockdown Vs. Evacuation Procedure Sorter
 description: Students classify correct student actions as belonging to lockdown or evacuation procedure, distinguishing the two standard school safety responses. No scenario content describes a triggering event — only the procedure and correct student actions.
-image: /sims/lockdown-vs-evacuation-procedure-sorter/lockdown-vs-evacuation-procedure-sorter.png
+image: sims/lockdown-vs-evacuation-procedure-sorter/lockdown-vs-evacuation-procedure-sorter.png
 og:image: /sims/lockdown-vs-evacuation-procedure-sorter/lockdown-vs-evacuation-procedure-sorter.png
 twitter:image: /sims/lockdown-vs-evacuation-procedure-sorter/lockdown-vs-evacuation-procedure-sorter.png
 social:

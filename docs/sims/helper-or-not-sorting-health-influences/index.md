@@ -1,7 +1,7 @@
 ---
 title: Helper or Not? Sorting Health Influences
 description: Students distinguish a positive health influence from a negative health influence by sorting illustrated scenario cards into two labeled bins, directly supporting benchmark 0.7.2.1.
-image: /sims/helper-or-not-sorting-health-influences/helper-or-not-sorting-health-influences.png
+image: sims/helper-or-not-sorting-health-influences/helper-or-not-sorting-health-influences.png
 og:image: /sims/helper-or-not-sorting-health-influences/helper-or-not-sorting-health-influences.png
 twitter:image: /sims/helper-or-not-sorting-health-influences/helper-or-not-sorting-health-influences.png
 social:

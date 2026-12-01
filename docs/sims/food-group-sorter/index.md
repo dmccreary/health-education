@@ -1,7 +1,7 @@
 ---
 title: Food Group Sorting Game
 description: Students identify and name which of the five food groups a given food belongs to (Fruits, Vegetables, Grains, Protein Foods, Dairy) by dragging a food picture into the correct labeled bin.
-image: /sims/food-group-sorter/food-group-sorter.png
+image: sims/food-group-sorter/food-group-sorter.png
 og:image: /sims/food-group-sorter/food-group-sorter.png
 twitter:image: /sims/food-group-sorter/food-group-sorter.png
 social:

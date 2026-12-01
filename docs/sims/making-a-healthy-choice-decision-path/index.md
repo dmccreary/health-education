@@ -1,7 +1,7 @@
 ---
 title: Making a Healthy Choice Decision Path
 description: Students explain the steps of making a health decision — noticing the influence, thinking about the choice, and asking for help if needed — using a step-through walkthrough with a concrete, relatable scenario.
-image: /sims/making-a-healthy-choice-decision-path/making-a-healthy-choice-decision-path.png
+image: sims/making-a-healthy-choice-decision-path/making-a-healthy-choice-decision-path.png
 og:image: /sims/making-a-healthy-choice-decision-path/making-a-healthy-choice-decision-path.png
 twitter:image: /sims/making-a-healthy-choice-decision-path/making-a-healthy-choice-decision-path.png
 social:

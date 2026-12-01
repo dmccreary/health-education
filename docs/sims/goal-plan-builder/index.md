@@ -1,7 +1,7 @@
 ---
 title: Goal Plan Builder
 description: Students construct a complete, specific health goal plan by filling in five required elements (target, steps and timeframe, supports, barriers and responses, tracking method) for a health area of their choice.
-image: /sims/goal-plan-builder/goal-plan-builder.png
+image: sims/goal-plan-builder/goal-plan-builder.png
 og:image: /sims/goal-plan-builder/goal-plan-builder.png
 twitter:image: /sims/goal-plan-builder/goal-plan-builder.png
 social:

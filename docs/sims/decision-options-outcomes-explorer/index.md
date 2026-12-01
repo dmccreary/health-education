@@ -1,7 +1,7 @@
 ---
 title: Decision Options and Outcomes Explorer
 description: Students describe two or more options for a health-related decision and the likely outcome of each option.
-image: /sims/decision-options-outcomes-explorer/decision-options-outcomes-explorer.png
+image: sims/decision-options-outcomes-explorer/decision-options-outcomes-explorer.png
 og:image: /sims/decision-options-outcomes-explorer/decision-options-outcomes-explorer.png
 twitter:image: /sims/decision-options-outcomes-explorer/decision-options-outcomes-explorer.png
 social:

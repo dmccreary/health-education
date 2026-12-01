@@ -1,7 +1,7 @@
 ---
 title: Healthy Screen Time or Not?
 description: Students distinguish healthy, safe technology use from unsafe or unhealthy technology use by sorting illustrated scenario cards into two labeled bins, applying the Healthy Technology Use concept.
-image: /sims/healthy-screen-time-or-not/healthy-screen-time-or-not.png
+image: sims/healthy-screen-time-or-not/healthy-screen-time-or-not.png
 og:image: /sims/healthy-screen-time-or-not/healthy-screen-time-or-not.png
 twitter:image: /sims/healthy-screen-time-or-not/healthy-screen-time-or-not.png
 social:

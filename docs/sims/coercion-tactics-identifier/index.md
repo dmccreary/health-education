@@ -1,7 +1,7 @@
 ---
 title: Coercion Tactics Identifier
 description: Students analyze short dialogue examples to identify which of five coercion tactics (guilt-tripping, repeated pressure, threats, exploiting power differences, wearing someone down) is present.
-image: /sims/coercion-tactics-identifier/coercion-tactics-identifier.png
+image: sims/coercion-tactics-identifier/coercion-tactics-identifier.png
 og:image: /sims/coercion-tactics-identifier/coercion-tactics-identifier.png
 twitter:image: /sims/coercion-tactics-identifier/coercion-tactics-identifier.png
 social:

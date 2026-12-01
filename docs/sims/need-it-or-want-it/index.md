@@ -1,7 +1,7 @@
 ---
 title: Need It or Want It?
 description: Students identify personal health needs, wants, and desires by sorting illustrated items into "Need" and "Want" bins, supporting benchmark 0.7.8.1.
-image: /sims/need-it-or-want-it/need-it-or-want-it.png
+image: sims/need-it-or-want-it/need-it-or-want-it.png
 og:image: /sims/need-it-or-want-it/need-it-or-want-it.png
 twitter:image: /sims/need-it-or-want-it/need-it-or-want-it.png
 social:

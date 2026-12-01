@@ -1,7 +1,7 @@
 ---
 title: Emergency or Not? Scenario Sorter
 description: Students apply warning-sign criteria to recognize which realistic scenarios are true emergencies requiring an immediate call for help, and which are not.
-image: /sims/emergency-or-not-scenario-sorter/emergency-or-not-scenario-sorter.png
+image: sims/emergency-or-not-scenario-sorter/emergency-or-not-scenario-sorter.png
 og:image: /sims/emergency-or-not-scenario-sorter/emergency-or-not-scenario-sorter.png
 twitter:image: /sims/emergency-or-not-scenario-sorter/emergency-or-not-scenario-sorter.png
 social:

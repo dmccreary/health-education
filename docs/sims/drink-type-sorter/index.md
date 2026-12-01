@@ -1,7 +1,7 @@
 ---
 title: Drink Type Sorter
 description: Students recall different drink types and the benefits they provide by sorting drink pictures into "everyday drink" and "occasional treat" bins.
-image: /sims/drink-type-sorter/drink-type-sorter.png
+image: sims/drink-type-sorter/drink-type-sorter.png
 og:image: /sims/drink-type-sorter/drink-type-sorter.png
 twitter:image: /sims/drink-type-sorter/drink-type-sorter.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Boundary-Setting Response Builder
 description: Students apply boundary-setting strategies by choosing and sequencing an effective response to a realistic peer-pressure scenario, including digital-pressure scenarios.
-image: /sims/boundary-setting-response-builder/boundary-setting-response-builder.png
+image: sims/boundary-setting-response-builder/boundary-setting-response-builder.png
 og:image: /sims/boundary-setting-response-builder/boundary-setting-response-builder.png
 twitter:image: /sims/boundary-setting-response-builder/boundary-setting-response-builder.png
 social:

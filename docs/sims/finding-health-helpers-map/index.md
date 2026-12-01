@@ -1,7 +1,7 @@
 ---
 title: Finding Health Helpers at School and in the Community
 description: Students locate and identify school and community health helpers and describe the role each one plays.
-image: /sims/finding-health-helpers-map/finding-health-helpers-map.png
+image: sims/finding-health-helpers-map/finding-health-helpers-map.png
 og:image: /sims/finding-health-helpers-map/finding-health-helpers-map.png
 twitter:image: /sims/finding-health-helpers-map/finding-health-helpers-map.png
 social:

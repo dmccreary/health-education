@@ -1,7 +1,7 @@
 ---
 title: Media Message Detective
 description: Students analyze short, realistic media examples (an ad, a game scene, a social post) to identify what the media is trying to influence and whether the influence supports or works against a healthy choice.
-image: /sims/media-message-detective/media-message-detective.png
+image: sims/media-message-detective/media-message-detective.png
 og:image: /sims/media-message-detective/media-message-detective.png
 twitter:image: /sims/media-message-detective/media-message-detective.png
 social:

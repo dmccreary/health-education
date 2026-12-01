@@ -1,5 +1,5 @@
 ---
-title: Symptom Timeline: Cold vs. Stomach Bug
+title: "Symptom Timeline: Cold vs. Stomach Bug"
 description: Students compare how symptoms typically progress over several days for a common cold versus a stomach bug, to better recognize what their body might be experiencing.
 status: scaffold
 library: vis-timeline

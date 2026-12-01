@@ -1,7 +1,7 @@
 ---
 title: Belonging Classroom Map
 description: Students identify visible signs that a classroom character feels a sense of belonging (or does not yet) and describe what caring relationship helped create that feeling.
-image: /sims/belonging-classroom-map/belonging-classroom-map.png
+image: sims/belonging-classroom-map/belonging-classroom-map.png
 og:image: /sims/belonging-classroom-map/belonging-classroom-map.png
 twitter:image: /sims/belonging-classroom-map/belonging-classroom-map.png
 social:

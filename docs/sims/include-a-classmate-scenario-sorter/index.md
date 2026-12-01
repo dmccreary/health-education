@@ -1,7 +1,7 @@
 ---
 title: Include-a-Classmate Scenario Sorter
 description: Students apply strategies for including and supporting others by choosing the most inclusive response to short school scenarios.
-image: /sims/include-a-classmate-scenario-sorter/include-a-classmate-scenario-sorter.png
+image: sims/include-a-classmate-scenario-sorter/include-a-classmate-scenario-sorter.png
 og:image: /sims/include-a-classmate-scenario-sorter/include-a-classmate-scenario-sorter.png
 twitter:image: /sims/include-a-classmate-scenario-sorter/include-a-classmate-scenario-sorter.png
 social:

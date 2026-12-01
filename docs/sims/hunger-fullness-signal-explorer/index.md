@@ -1,7 +1,7 @@
 ---
 title: Reading Your Body's Signals
 description: Students recall and identify body signals for hunger and fullness by matching feeling-cards to a labeled body figure.
-image: /sims/hunger-fullness-signal-explorer/hunger-fullness-signal-explorer.png
+image: sims/hunger-fullness-signal-explorer/hunger-fullness-signal-explorer.png
 og:image: /sims/hunger-fullness-signal-explorer/hunger-fullness-signal-explorer.png
 twitter:image: /sims/hunger-fullness-signal-explorer/hunger-fullness-signal-explorer.png
 social:

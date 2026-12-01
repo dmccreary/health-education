@@ -1,7 +1,7 @@
 ---
 title: Boundary Erosion Timeline Simulator
 description: Students examine a sequence of small digital
-image: /sims/boundary-erosion-timeline-simulator/boundary-erosion-timeline-simulator.png
+image: sims/boundary-erosion-timeline-simulator/boundary-erosion-timeline-simulator.png
 og:image: /sims/boundary-erosion-timeline-simulator/boundary-erosion-timeline-simulator.png
 twitter:image: /sims/boundary-erosion-timeline-simulator/boundary-erosion-timeline-simulator.png
 social:

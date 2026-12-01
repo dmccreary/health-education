@@ -1,7 +1,7 @@
 ---
 title: Buckle Up and Gear Up
 description: Students practice matching the correct injury-prevention gear to a given activity, reinforcing the Injury Prevention concept through hands-on drag-and-drop matching.
-image: /sims/buckle-up-and-gear-up/buckle-up-and-gear-up.png
+image: sims/buckle-up-and-gear-up/buckle-up-and-gear-up.png
 og:image: /sims/buckle-up-and-gear-up/buckle-up-and-gear-up.png
 twitter:image: /sims/buckle-up-and-gear-up/buckle-up-and-gear-up.png
 social:

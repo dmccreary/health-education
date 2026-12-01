@@ -1,7 +1,7 @@
 ---
 title: Macronutrient Explorer
 description: Students explain the job of each macronutrient (carbohydrates, protein, fats) and classify example foods under the correct macronutrient category.
-image: /sims/macronutrient-explorer/macronutrient-explorer.png
+image: sims/macronutrient-explorer/macronutrient-explorer.png
 og:image: /sims/macronutrient-explorer/macronutrient-explorer.png
 twitter:image: /sims/macronutrient-explorer/macronutrient-explorer.png
 social:

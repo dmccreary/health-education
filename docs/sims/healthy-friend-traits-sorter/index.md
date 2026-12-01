@@ -1,7 +1,7 @@
 ---
 title: Healthy Friend Traits Sorter
 description: Students identify and classify short scenario cards as showing a healthy or unhealthy peer trait, then explain what makes each one healthy or unhealthy.
-image: /sims/healthy-friend-traits-sorter/healthy-friend-traits-sorter.png
+image: sims/healthy-friend-traits-sorter/healthy-friend-traits-sorter.png
 og:image: /sims/healthy-friend-traits-sorter/healthy-friend-traits-sorter.png
 twitter:image: /sims/healthy-friend-traits-sorter/healthy-friend-traits-sorter.png
 social:

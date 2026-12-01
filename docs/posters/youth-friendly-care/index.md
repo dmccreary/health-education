@@ -1,5 +1,5 @@
 ---
-title: Youth-Friendly Care: Rights, Respect, and Access
+title: "Youth-Friendly Care: Rights, Respect, and Access"
 description: Five clinic doors explore privacy, cultural safety, sexual health, mental health, and access supports.
 hide:
   - toc

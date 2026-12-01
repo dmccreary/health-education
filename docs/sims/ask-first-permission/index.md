@@ -1,7 +1,7 @@
 ---
 title: Ask First! Permission Scenarios
 description: Students demonstrate the practice of asking permission before using technology or sharing information by choosing the correct next step in short scenarios.
-image: /sims/ask-first-permission/ask-first-permission.png
+image: sims/ask-first-permission/ask-first-permission.png
 og:image: /sims/ask-first-permission/ask-first-permission.png
 twitter:image: /sims/ask-first-permission/ask-first-permission.png
 social:

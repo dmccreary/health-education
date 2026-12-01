@@ -1,7 +1,7 @@
 ---
 title: Healthy vs. Unhealthy Expression Sorter
 description: Students differentiate between healthy and unhealthy ways of expressing emotions by sorting example statements and actions into the correct category.
-image: /sims/expression-style-sorter/expression-style-sorter.png
+image: sims/expression-style-sorter/expression-style-sorter.png
 og:image: /sims/expression-style-sorter/expression-style-sorter.png
 twitter:image: /sims/expression-style-sorter/expression-style-sorter.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Who Shapes My Health Choices?
 description: Students classify everyday scenarios into the correct source of influence (family, friends, school, community, media, culture) and explain whether each example nudges a health behavior in a helpful or unhelpful direction.
-image: /sims/health-influence-explorer/health-influence-explorer.png
+image: sims/health-influence-explorer/health-influence-explorer.png
 og:image: /sims/health-influence-explorer/health-influence-explorer.png
 twitter:image: /sims/health-influence-explorer/health-influence-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Match the Body Language
 description: Students identify the feeling behind common nonverbal cues by matching simple cartoon body-language poses to the feeling they most likely show.
-image: /sims/match-the-body-language/match-the-body-language.png
+image: sims/match-the-body-language/match-the-body-language.png
 og:image: /sims/match-the-body-language/match-the-body-language.png
 twitter:image: /sims/match-the-body-language/match-the-body-language.png
 social:

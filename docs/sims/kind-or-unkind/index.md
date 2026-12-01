@@ -1,7 +1,7 @@
 ---
 title: Kind or Unkind?
 description: Students distinguish Kind Behavior from Unkind Behavior by sorting illustrated scenario cards into two labeled bins.
-image: /sims/kind-or-unkind/kind-or-unkind.png
+image: sims/kind-or-unkind/kind-or-unkind.png
 og:image: /sims/kind-or-unkind/kind-or-unkind.png
 twitter:image: /sims/kind-or-unkind/kind-or-unkind.png
 social:

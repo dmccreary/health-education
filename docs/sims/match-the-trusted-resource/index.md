@@ -1,7 +1,7 @@
 ---
 title: Match The Trusted Resource
 description: Students determine which trusted adult or resource is needed for a range of health situations and justify the choice.
-image: /sims/match-the-trusted-resource/match-the-trusted-resource.png
+image: sims/match-the-trusted-resource/match-the-trusted-resource.png
 og:image: /sims/match-the-trusted-resource/match-the-trusted-resource.png
 twitter:image: /sims/match-the-trusted-resource/match-the-trusted-resource.png
 social:

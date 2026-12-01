@@ -1,7 +1,7 @@
 ---
 title: Consent Signal Sorter
 description: Students classify everyday statements as showing real consent or not, reinforcing that consent must be freely given, specific, and reversible.
-image: /sims/consent-signal-sorter/consent-signal-sorter.png
+image: sims/consent-signal-sorter/consent-signal-sorter.png
 og:image: /sims/consent-signal-sorter/consent-signal-sorter.png
 twitter:image: /sims/consent-signal-sorter/consent-signal-sorter.png
 social:

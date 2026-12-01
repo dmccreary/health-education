@@ -1,7 +1,7 @@
 ---
 title: Infectious vs Non-Infectious Sorter
 description: Students differentiate infectious from non-infectious diseases by sorting example illnesses into the correct category and reviewing the reasoning for each.
-image: /sims/infectious-vs-noninfectious-sorter/infectious-vs-noninfectious-sorter.png
+image: sims/infectious-vs-noninfectious-sorter/infectious-vs-noninfectious-sorter.png
 og:image: /sims/infectious-vs-noninfectious-sorter/infectious-vs-noninfectious-sorter.png
 twitter:image: /sims/infectious-vs-noninfectious-sorter/infectious-vs-noninfectious-sorter.png
 social:

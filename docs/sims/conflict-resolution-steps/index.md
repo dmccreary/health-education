@@ -1,7 +1,7 @@
 ---
 title: Four Steps to Solve a Conflict
 description: Students apply the four-step healthy conflict resolution process to a simple playground scenario by choosing what to do at each step.
-image: /sims/conflict-resolution-steps/conflict-resolution-steps.png
+image: sims/conflict-resolution-steps/conflict-resolution-steps.png
 og:image: /sims/conflict-resolution-steps/conflict-resolution-steps.png
 twitter:image: /sims/conflict-resolution-steps/conflict-resolution-steps.png
 social:

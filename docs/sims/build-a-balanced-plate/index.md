@@ -1,7 +1,7 @@
 ---
 title: Build a Balanced Plate
 description: Students design a balanced meal by selecting and placing foods from different food groups onto a plate, then evaluate whether their plate meets a balanced-meal target.
-image: /sims/build-a-balanced-plate/build-a-balanced-plate.png
+image: sims/build-a-balanced-plate/build-a-balanced-plate.png
 og:image: /sims/build-a-balanced-plate/build-a-balanced-plate.png
 twitter:image: /sims/build-a-balanced-plate/build-a-balanced-plate.png
 social:

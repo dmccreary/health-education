@@ -1,7 +1,7 @@
 ---
 title: Commercial Vs. Traditional Tobacco Comparison Tool
 description: Students evaluate why commercial tobacco addiction and
-image: /sims/commercial-vs-traditional-tobacco-comparison-hs/commercial-vs-traditional-tobacco-comparison-hs.png
+image: sims/commercial-vs-traditional-tobacco-comparison-hs/commercial-vs-traditional-tobacco-comparison-hs.png
 og:image: /sims/commercial-vs-traditional-tobacco-comparison-hs/commercial-vs-traditional-tobacco-comparison-hs.png
 twitter:image: /sims/commercial-vs-traditional-tobacco-comparison-hs/commercial-vs-traditional-tobacco-comparison-hs.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Allergy Response Decision Guide
 description: Students apply allergy prevention and response knowledge by working through short scenarios and choosing the correct next step, reinforcing when a symptom requires telling an adult versus when it is a medical emergency.
-image: /sims/allergy-response-decision-guide/allergy-response-decision-guide.png
+image: sims/allergy-response-decision-guide/allergy-response-decision-guide.png
 og:image: /sims/allergy-response-decision-guide/allergy-response-decision-guide.png
 twitter:image: /sims/allergy-response-decision-guide/allergy-response-decision-guide.png
 social:

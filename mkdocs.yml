@@ -8,17 +8,18 @@ site_description: 'Interactive intelligent textbook for health education for K-1
 site_author: 'Dan McCreary'
 site_url: 'https://dmccreary.github.io/health-education/'
 
-# Hooks — runs local Python before/after page processing.
-# `plugins/social_override.py` injects og:title, og:description, og:image,
-# og:type, og:url, and twitter:* meta tags on every page using each page's
-# frontmatter `title:` / `description:` / `image:` (falling back to the site-
-# wide values and `img/cover.png`). This is the Cairo-free path to social-
-# media previews — works without `pip install "mkdocs-material[imaging]"`.
-# If the `social` plugin below is ever enabled, the same hook also rewrites
-# its auto-generated `/assets/images/social/...` URLs to point at the
-# declared cover image. Verify the result with `bk-check-social-cover`.
+# Hooks — MkDocs-only (Zensical does not run `hooks:` at all).
+# The social-preview logic formerly in `plugins/social_override.py` now
+# lives in `overrides/main.html` (a theme template override), which works
+# on both builders from one source of truth. Verify the result with
+# `bk-check-social-cover`.
+# `hooks/mkdocs_serve_warning.py` just warns when this book is previewed
+# with `mkdocs serve` instead of `zensical serve` (relative <iframe src>
+# paths aren't rewritten under MkDocs). It is silent under `mkdocs build`,
+# so `mkdocs build --strict` still passes clean, and Zensical never loads
+# `hooks:` entries at all.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 # Repository
 repo_name: 'GitHub Repo'
@@ -379,6 +380,8 @@ nav:
               - My Personal Space Bubble: sims/personal-space-bubble/index.md
               - Sort the Peer Relationship: sims/peer-relationship-sorter/index.md
           - 2. Food, Energy, and Safe Eating:
+              - Comparing Sugar and Caffeine in Drinks: sims/drink-comparison-chart/index.md
+              - "From Store to Plate — Keeping Food Safe": sims/food-safety-workflow/index.md
               - What Each Food Group Does: sims/food-group-function-explorer/index.md
               - Where Does Your Energy Come From?: sims/food-energy-cause-effect/index.md
           - 3. Handling Conflict and Kind Play:
@@ -502,6 +505,7 @@ nav:
               - Build-A-Meal Planner: sims/build-a-meal-planner/index.md
               - Kitchen Safety Hotspot Explorer: sims/kitchen-safety-hotspot-explorer/index.md
               - Nutrition Label Face-Off: sims/nutrition-label-face-off/index.md
+              - Water vs. Other Drinks — Sugar and Caffeine: sims/water-vs-other-drinks-chart/index.md
               - World Traditions, Same Nutrients: sims/world-traditions-same-nutrients/index.md
           - 3. Managing Emotions and Relationships:
               - Calm-Down Strategy Matcher: sims/calm-down-strategy-matcher/index.md
@@ -546,8 +550,10 @@ nav:
               - Caffeine and the Adolescent Body Explorer: sims/caffeine-adolescent-body-explorer/index.md
               - Community Food Access Network Map: sims/community-food-access-network-map/index.md
               - Dietary Guidelines Comparison Explorer: sims/dietary-guidelines-comparison-explorer/index.md
+              - Indigenous Food Sovereignty Milestones: sims/indigenous-food-sovereignty-milestones/index.md
               - Marketing Claims Fact-Checker: sims/marketing-claims-fact-checker/index.md
               - Nutrition Facts Label Decoder: sims/nutrition-facts-label-decoder/index.md
+              - Sugar Content and Blood Sugar Response Comparison: sims/sugar-content-blood-sugar-comparison/index.md
           - 2. Relationships, Boundaries, and Consent:
               - Boundary-Setting Script Builder: sims/boundary-setting-script-builder/index.md
               - Coercion Tactics Identifier: sims/coercion-tactics-identifier/index.md
@@ -556,6 +562,7 @@ nav:
               - Everyday Consent Moments Card Sort: sims/everyday-consent-moments-card-sort/index.md
               - Healthy Versus Unhealthy Pattern Sorter: sims/healthy-unhealthy-pattern-sorter/index.md
               - Relationship Structures Explorer: sims/relationship-structures-explorer/index.md
+              - Responding to Coercion Scenario Simulator: sims/responding-to-coercion-scenario-simulator/index.md
           - 3. Healthcare Access and Sexual Health:
               - Comprehensive Health Care Concept Map: sims/comprehensive-health-care-concept-map/index.md
               - Curable Versus Manageable STI Classifier: sims/curable-versus-manageable-sti-classifier/index.md
@@ -589,6 +596,7 @@ nav:
               - Handwashing Effectiveness Simulator: sims/handwashing-effectiveness-simulator/index.md
               - Heimlich Maneuver Step Sequencer: sims/heimlich-maneuver-step-sequencer/index.md
               - Infectious Disease Transmission Routes Map: sims/infectious-disease-transmission-routes-map/index.md
+              - Sample Weekly Activity Minutes by Type: sims/sample-weekly-activity-minutes/index.md
               - Sleep Influence Sorter: sims/sleep-influence-sorter/index.md
               - Talk Test Intensity Explorer: sims/talk-test-intensity-explorer/index.md
               - Weekly Workout Plan Builder: sims/weekly-workout-plan-builder/index.md
@@ -641,6 +649,8 @@ nav:
               - Supports And Barriers Sorting Board: sims/supports-and-barriers-sorting-board/index.md
       - Grades 9-12:
           - 1. Food and Nutrition:
+              - Community Nutrition Initiative Evaluator: sims/community-initiative-evaluator/index.md
+              - Evaluating Beverages - What's Actually in the Bottle?: sims/beverage-evidence-chart/index.md
               - Food Label Decoder: sims/food-label-decoder/index.md
               - Food System to Chronic Disease Pathway: sims/food-system-disease-pathway/index.md
               - Nutrition Plan Builder: sims/nutrition-plan-builder/index.md
@@ -648,6 +658,7 @@ nav:
           - 2. Relationships and Respect:
               - Conflict or Pressure? A Decision Guide: sims/conflict-pressure-decision-guide/index.md
               - Mapping Your Relationship Structures: sims/relationship-structure-mapper/index.md
+              - Shifting Legal and Social Norms in Relationships: sims/relationship-norms-timeline/index.md
               - Stereotype vs. Evidence Sorter: sims/stereotype-evidence-sorter/index.md
           - 3. Consent and Boundaries:
               - Genuine Yes or Reluctant Compliance?: sims/genuine-consent-signal-sorter/index.md
@@ -706,6 +717,7 @@ nav:
           - 10. Substances - Effects and Safer Choices:
               - Adolescent Brain Vulnerability Explorer: sims/adolescent-brain-vulnerability-explorer/index.md
               - Commercial Vs. Traditional Tobacco Comparison Tool: sims/commercial-vs-traditional-tobacco-comparison-hs/index.md
+              - Comparing Documented Physiological Risk Areas by Substance: sims/physiological-risk-areas-by-substance/index.md
               - Holistic Wellness Framework Explorer: sims/holistic-wellness-framework-explorer/index.md
               - Impairment And Decision Quality Simulator: sims/impairment-and-decision-quality-simulator/index.md
               - Integrating Traditional And Conventional Medicine Decision Tool: sims/integrating-traditional-conventional-medicine-tool/index.md
@@ -713,6 +725,7 @@ nav:
               - Substance Use Ripple Effect Mapper: sims/substance-use-ripple-effect-mapper/index.md
               - Substance-Free Coping Toolkit Builder: sims/substance-free-coping-toolkit-builder/index.md
           - 11. Substance Recovery and Resilience:
+              - Alcohol Effects Timeline Explorer: sims/alcohol-effects-timeline-explorer/index.md
               - Cannabis Effects By Timescale Sorter: sims/cannabis-effects-timescale-sorter/index.md
               - Community-Integrated Recovery Systems Map: sims/community-integrated-recovery-systems-map/index.md
               - Overdose Response Sequence Simulator: sims/overdose-response-sequence-simulator/index.md
@@ -722,22 +735,29 @@ nav:
           - 12. Substance Policy and Law:
               - Retail Density and Marketing Policy Impact Map: sims/retail-density-marketing-policy-map/index.md
               - Substance Law Category Explorer: sims/substance-law-category-explorer/index.md
+              - Substance Use Cost Category Comparison: sims/substance-use-cost-category-comparison/index.md
           - 13. Influences on Health Behavior:
+              - Boundary and Consent Scenario Evaluator: sims/boundary-consent-scenario-evaluator/index.md
               - Conflict-Resolution Skill Rubric Rater: sims/conflict-resolution-rubric-rater/index.md
               - Health Claim Validity Checker Workflow: sims/health-claim-validity-checker/index.md
               - Health Resource Accessibility Checklist: sims/health-resource-accessibility-checklist/index.md
+              - Perceived Versus Actual Norms Simulator: sims/perceived-vs-actual-norms/index.md
               - Refusal Skill Strength Analyzer: sims/refusal-skill-strength-analyzer/index.md
               - Socio-Ecological Model Explorer: sims/socio-ecological-model-explorer/index.md
           - 14. Health Decision-Making and Goal-Setting:
+              - Consequence Weighing Calculator: sims/consequence-weighing-calculator/index.md
               - Decision-Making to Goal-Setting Bridge: sims/decision-to-goal-bridge/index.md
+              - Goal Strategy Builder: sims/goal-strategy-builder/index.md
               - Goal Strategy Outcome Evaluation Rubric: sims/goal-strategy-outcome-rubric/index.md
               - Health Goal Focus Area Self-Assessment: sims/health-goal-focus-area-assessment/index.md
               - Multiple Perspectives Stakeholder Map: sims/multiple-perspectives-stakeholder-map/index.md
               - The DECIDE Framework Walkthrough: sims/decide-framework-walkthrough/index.md
           - 15. Health Promotion and Behavior Change:
               - Audience Tailoring Comparison Tool: sims/audience-tailoring-comparison/index.md
+              - Health Message Campaign Builder: sims/health-message-campaign-builder/index.md
               - Health Promotion Levers Across Levels: sims/health-promotion-levers-map/index.md
               - Impact Evaluation Dashboard: sims/impact-evaluation-dashboard/index.md
+              - Supports and Barriers Sorter: sims/supports-barriers-sorter/index.md
               - The Behavior-Change Cycle: sims/behavior-change-cycle/index.md
 
   - Posters:
@@ -835,7 +855,9 @@ nav:
     - What is a Learning Graph: learning-graph/index.md
     - Mascot Character Sheet: img/mascot/character-sheet.md
     - Mascot Tests: learning-graph/mascot-test.md
+    - Poster Idea Catalog: posters/poster-ideas.md
     - Sample Prompts:
+      - List of Sample Prompts: learning-graph/prompts/index.md
       - Cover Image Prompt: img/cover-image-prompt.md
       - Mascot Image Prompts: img/mascot/mascot-image-prompts.md
       - Generate All Mascots: learning-graph/prompts/generate-all-mascots.md
@@ -850,6 +872,12 @@ nav:
 # Theme configuration
 theme:
   name: material
+  # `variant: classic` tells Zensical to render the Material-for-MkDocs look;
+  # mkdocs-material itself ignores this key (harmless under the old builder).
+  variant: classic
+  # overrides/main.html extends base.html's extrahead block for the social
+  # preview meta tags described above. overrides/404.html is the custom
+  # error page.
   custom_dir: overrides
   static_templates:
     - 404.html
@@ -923,18 +951,22 @@ extra_css:
 extra_javascript:
   - js/extra.js
 
-# Exclude prompt scratch files and TODOs from build/search/sitemap
+# Exclude prompt scratch files and TODOs from build/search/sitemap.
+# NOTE: these globs are intentionally prefix-anchored (not the fleet-standard
+# substring-match `**/*image-prompt*.md`), because this repo has two
+# genuine, nav-linked pages whose names contain "image-prompt" as a substring
+# rather than a prefix — docs/img/cover-image-prompt.md and
+# docs/img/mascot/mascot-image-prompts.md (both linked from the
+# Administration > Sample Prompts nav section). Broadening to a substring
+# match would silently delete them from the build.
 exclude_docs: |
   **/image-prompt*.md
   **/image-prompts*.md
   **/cover-prompt.md
   **/TODO.md
   **/index-template.md
-
-# Rebuild on changes during `mkdocs serve`
-watch:
-  - docs
-  - mkdocs.yml
+  learning-graph/book-metrics.md
+  learning-graph/chapter-metrics.md
 
 # Extra
 extra:

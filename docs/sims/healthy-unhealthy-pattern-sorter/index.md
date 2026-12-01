@@ -1,7 +1,7 @@
 ---
 title: Healthy Versus Unhealthy Pattern Sorter
 description: Students evaluate short relationship scenarios (family, friend, or romantic) to judge whether each reflects a healthy characteristic, an unhealthy pattern, or a single non-pattern moment.
-image: /sims/healthy-unhealthy-pattern-sorter/healthy-unhealthy-pattern-sorter.png
+image: sims/healthy-unhealthy-pattern-sorter/healthy-unhealthy-pattern-sorter.png
 og:image: /sims/healthy-unhealthy-pattern-sorter/healthy-unhealthy-pattern-sorter.png
 twitter:image: /sims/healthy-unhealthy-pattern-sorter/healthy-unhealthy-pattern-sorter.png
 social:

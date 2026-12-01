@@ -1,7 +1,7 @@
 ---
 title: Goal Strategy Outcome Evaluation Rubric
 description: Evaluate a completed goal-setting scenario's process
-image: /sims/goal-strategy-outcome-rubric/goal-strategy-outcome-rubric.png
+image: sims/goal-strategy-outcome-rubric/goal-strategy-outcome-rubric.png
 og:image: /sims/goal-strategy-outcome-rubric/goal-strategy-outcome-rubric.png
 twitter:image: /sims/goal-strategy-outcome-rubric/goal-strategy-outcome-rubric.png
 social:

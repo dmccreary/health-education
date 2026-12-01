@@ -1,7 +1,7 @@
 ---
 title: What Counts as Bullying?
 description: Students describe how bullying affects individuals and distinguish bullying situations from one-time disagreements by sorting short scenario cards into two categories.
-image: /sims/bullying-identification-sorter/bullying-identification-sorter.png
+image: sims/bullying-identification-sorter/bullying-identification-sorter.png
 og:image: /sims/bullying-identification-sorter/bullying-identification-sorter.png
 twitter:image: /sims/bullying-identification-sorter/bullying-identification-sorter.png
 social:

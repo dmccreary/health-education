@@ -1,7 +1,7 @@
 ---
 title: Let's Move Our Bodies!
 description: Students explain why daily movement helps the body feel good and stay healthy by following along with a simple animated character performing different movement activities and seeing a "happy energy" meter respond.
-image: /sims/lets-move-our-bodies/lets-move-our-bodies.png
+image: sims/lets-move-our-bodies/lets-move-our-bodies.png
 og:image: /sims/lets-move-our-bodies/lets-move-our-bodies.png
 twitter:image: /sims/lets-move-our-bodies/lets-move-our-bodies.png
 social:

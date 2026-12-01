@@ -1,7 +1,7 @@
 ---
 title: CPR Compression Rate and Depth Trainer
 description: Students apply correct chest compression rate (100-120
-image: /sims/cpr-compression-rate-depth-trainer/cpr-compression-rate-depth-trainer.png
+image: sims/cpr-compression-rate-depth-trainer/cpr-compression-rate-depth-trainer.png
 og:image: /sims/cpr-compression-rate-depth-trainer/cpr-compression-rate-depth-trainer.png
 twitter:image: /sims/cpr-compression-rate-depth-trainer/cpr-compression-rate-depth-trainer.png
 social:

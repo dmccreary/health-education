@@ -1,7 +1,7 @@
 ---
 title: Boundary-Setting Practice Scenarios
 description: Students practice constructing a clear boundary-setting statement using the name-it, feel-it, state-it pattern across several peer scenarios.
-image: /sims/boundary-setting-practice-scenarios/boundary-setting-practice-scenarios.png
+image: sims/boundary-setting-practice-scenarios/boundary-setting-practice-scenarios.png
 og:image: /sims/boundary-setting-practice-scenarios/boundary-setting-practice-scenarios.png
 twitter:image: /sims/boundary-setting-practice-scenarios/boundary-setting-practice-scenarios.png
 social:

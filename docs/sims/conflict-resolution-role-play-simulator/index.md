@@ -1,7 +1,7 @@
 ---
 title: Conflict Resolution Role-Play Simulator
 description: Students demonstrate the five-step conflict-resolution process by choosing the best response at each stage of a branching peer conflict scenario.
-image: /sims/conflict-resolution-role-play-simulator/conflict-resolution-role-play-simulator.png
+image: sims/conflict-resolution-role-play-simulator/conflict-resolution-role-play-simulator.png
 og:image: /sims/conflict-resolution-role-play-simulator/conflict-resolution-role-play-simulator.png
 twitter:image: /sims/conflict-resolution-role-play-simulator/conflict-resolution-role-play-simulator.png
 social:

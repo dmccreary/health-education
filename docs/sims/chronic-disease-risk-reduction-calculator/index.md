@@ -1,7 +1,7 @@
 ---
 title: Chronic Disease Risk Reduction Calculator
 description: Students evaluate how combinations of prevention
-image: /sims/chronic-disease-risk-reduction-calculator/chronic-disease-risk-reduction-calculator.png
+image: sims/chronic-disease-risk-reduction-calculator/chronic-disease-risk-reduction-calculator.png
 og:image: /sims/chronic-disease-risk-reduction-calculator/chronic-disease-risk-reduction-calculator.png
 twitter:image: /sims/chronic-disease-risk-reduction-calculator/chronic-disease-risk-reduction-calculator.png
 social:

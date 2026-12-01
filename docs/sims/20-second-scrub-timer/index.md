@@ -1,7 +1,7 @@
 ---
 title: 20-Second Scrub Timer
 description: Students practice the Handwashing routine by following along with a step-by-step, timed scrubbing sequence, reinforcing correct order and duration.
-image: /sims/20-second-scrub-timer/20-second-scrub-timer.png
+image: sims/20-second-scrub-timer/20-second-scrub-timer.png
 og:image: /sims/20-second-scrub-timer/20-second-scrub-timer.png
 twitter:image: /sims/20-second-scrub-timer/20-second-scrub-timer.png
 social:

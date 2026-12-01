@@ -1,7 +1,7 @@
 ---
 title: Hygiene Traditions Around the World
 description: Students describe several different community and cultural hygiene traditions and explain that different traditions can all support health, without ranking any as more "correct" than another.
-image: /sims/hygiene-traditions-around-the-world/hygiene-traditions-around-the-world.png
+image: sims/hygiene-traditions-around-the-world/hygiene-traditions-around-the-world.png
 og:image: /sims/hygiene-traditions-around-the-world/hygiene-traditions-around-the-world.png
 twitter:image: /sims/hygiene-traditions-around-the-world/hygiene-traditions-around-the-world.png
 social:

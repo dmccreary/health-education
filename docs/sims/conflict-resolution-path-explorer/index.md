@@ -1,7 +1,7 @@
 ---
 title: Conflict Resolution Path Explorer
 description: Students apply the four-step conflict management pattern (pause, use an I-statement, listen, find a fair solution) to short realistic classroom and home scenarios by choosing the most respectful next step at each stage.
-image: /sims/conflict-resolution-path-explorer/conflict-resolution-path-explorer.png
+image: sims/conflict-resolution-path-explorer/conflict-resolution-path-explorer.png
 og:image: /sims/conflict-resolution-path-explorer/conflict-resolution-path-explorer.png
 twitter:image: /sims/conflict-resolution-path-explorer/conflict-resolution-path-explorer.png
 social:

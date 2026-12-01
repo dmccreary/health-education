@@ -1,7 +1,7 @@
 ---
 title: Foods Around the World
 description: Students recognize that foods from many cultural traditions belong to the same five food groups, connecting Cultural Food Tradition to Food Group.
-image: /sims/foods-around-the-world/foods-around-the-world.png
+image: sims/foods-around-the-world/foods-around-the-world.png
 og:image: /sims/foods-around-the-world/foods-around-the-world.png
 twitter:image: /sims/foods-around-the-world/foods-around-the-world.png
 social:

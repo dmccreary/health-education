@@ -1,5 +1,5 @@
 ---
-title: Nutrient Crew: Different Jobs, One Body
+title: "Nutrient Crew: Different Jobs, One Body"
 description: Five body-city departments show why carbohydrates, protein, fats, micronutrients, and water all matter.
 hide:
   - toc

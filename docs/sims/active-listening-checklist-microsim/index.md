@@ -1,7 +1,7 @@
 ---
 title: Are You Listening Actively?
 description: Students apply active listening behaviors by selecting which actions in a short scenario show active listening.
-image: /sims/active-listening-checklist-microsim/active-listening-checklist-microsim.png
+image: sims/active-listening-checklist-microsim/active-listening-checklist-microsim.png
 og:image: /sims/active-listening-checklist-microsim/active-listening-checklist-microsim.png
 twitter:image: /sims/active-listening-checklist-microsim/active-listening-checklist-microsim.png
 social:

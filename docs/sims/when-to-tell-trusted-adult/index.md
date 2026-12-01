@@ -1,7 +1,7 @@
 ---
 title: When to Tell a Trusted Adult
 description: Students recall common signs of emotional struggle and recognize that telling a trusted adult is always the right response.
-image: /sims/when-to-tell-trusted-adult/when-to-tell-trusted-adult.png
+image: sims/when-to-tell-trusted-adult/when-to-tell-trusted-adult.png
 og:image: /sims/when-to-tell-trusted-adult/when-to-tell-trusted-adult.png
 twitter:image: /sims/when-to-tell-trusted-adult/when-to-tell-trusted-adult.png
 social:

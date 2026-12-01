@@ -1,7 +1,7 @@
 ---
 title: Emotion-to-Behavior Pathway Explorer
 description: Students explain how a triggering situation leads to an emotion, and how that emotion can lead to two different possible behaviors depending on whether the emotion is managed.
-image: /sims/emotion-behavior-pathway-explorer/emotion-behavior-pathway-explorer.png
+image: sims/emotion-behavior-pathway-explorer/emotion-behavior-pathway-explorer.png
 og:image: /sims/emotion-behavior-pathway-explorer/emotion-behavior-pathway-explorer.png
 twitter:image: /sims/emotion-behavior-pathway-explorer/emotion-behavior-pathway-explorer.png
 social:

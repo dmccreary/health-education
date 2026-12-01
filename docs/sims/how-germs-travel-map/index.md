@@ -1,7 +1,7 @@
 ---
 title: How Germs Travel Map
 description: Students identify and explain the common paths germs travel between people, surfaces, and objects in a classroom scene.
-image: /sims/how-germs-travel-map/how-germs-travel-map.png
+image: sims/how-germs-travel-map/how-germs-travel-map.png
 og:image: /sims/how-germs-travel-map/how-germs-travel-map.png
 twitter:image: /sims/how-germs-travel-map/how-germs-travel-map.png
 social:

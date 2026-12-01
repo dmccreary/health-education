@@ -1,7 +1,7 @@
 ---
 title: Commercial Tobacco Vs. Traditional Tobacco Comparison
 description: Students differentiate commercial tobacco addiction from traditional/ceremonial tobacco use across purpose, preparation, frequency, and cultural meaning, correcting the common misconception that the two are the same practice.
-image: /sims/commercial-vs-traditional-tobacco/commercial-vs-traditional-tobacco.png
+image: sims/commercial-vs-traditional-tobacco/commercial-vs-traditional-tobacco.png
 og:image: /sims/commercial-vs-traditional-tobacco/commercial-vs-traditional-tobacco.png
 twitter:image: /sims/commercial-vs-traditional-tobacco/commercial-vs-traditional-tobacco.png
 social:

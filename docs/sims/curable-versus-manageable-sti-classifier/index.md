@@ -1,7 +1,7 @@
 ---
 title: Curable Versus Manageable STI Classifier
 description: Students classify named STIs (by text label only, no imagery) as curable or manageable-but-not-curable, and justify each classification using the bacterial-versus-viral distinction.
-image: /sims/curable-versus-manageable-sti-classifier/curable-versus-manageable-sti-classifier.png
+image: sims/curable-versus-manageable-sti-classifier/curable-versus-manageable-sti-classifier.png
 og:image: /sims/curable-versus-manageable-sti-classifier/curable-versus-manageable-sti-classifier.png
 twitter:image: /sims/curable-versus-manageable-sti-classifier/curable-versus-manageable-sti-classifier.png
 social:

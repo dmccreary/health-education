@@ -1,7 +1,7 @@
 ---
 title: Allergic Reaction Signs Explorer
 description: Students identify the signs of an allergic reaction across the skin, breathing, digestive system, and whole body, and recognize which signs signal an emergency.
-image: /sims/allergic-reaction-signs-explorer/allergic-reaction-signs-explorer.png
+image: sims/allergic-reaction-signs-explorer/allergic-reaction-signs-explorer.png
 og:image: /sims/allergic-reaction-signs-explorer/allergic-reaction-signs-explorer.png
 twitter:image: /sims/allergic-reaction-signs-explorer/allergic-reaction-signs-explorer.png
 social:

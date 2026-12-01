@@ -1,7 +1,7 @@
 ---
 title: Comprehensive Health Care Concept Map
 description: Students describe the components of comprehensive adolescent health care and explain how they connect within a single system of care rather than existing as separate services.
-image: /sims/comprehensive-health-care-concept-map/comprehensive-health-care-concept-map.png
+image: sims/comprehensive-health-care-concept-map/comprehensive-health-care-concept-map.png
 og:image: /sims/comprehensive-health-care-concept-map/comprehensive-health-care-concept-map.png
 twitter:image: /sims/comprehensive-health-care-concept-map/comprehensive-health-care-concept-map.png
 social:

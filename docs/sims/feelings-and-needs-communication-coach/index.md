@@ -1,7 +1,7 @@
 ---
 title: Feelings and Needs Communication Coach
 description: Students demonstrate communicating thoughts, feelings, wants, and needs in healthy ways by building a complete sentence from a picture prompt, matching the Grade 1 benchmark on communicating thoughts, feelings, wants, and needs in healthy ways.
-image: /sims/feelings-and-needs-communication-coach/feelings-and-needs-communication-coach.png
+image: sims/feelings-and-needs-communication-coach/feelings-and-needs-communication-coach.png
 og:image: /sims/feelings-and-needs-communication-coach/feelings-and-needs-communication-coach.png
 twitter:image: /sims/feelings-and-needs-communication-coach/feelings-and-needs-communication-coach.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Decision Consequence Explorer
 description: Students examine multiple options for a health-related situation and compare the likely short-term and long-term consequences of each.
-image: /sims/decision-consequence-explorer/decision-consequence-explorer.png
+image: sims/decision-consequence-explorer/decision-consequence-explorer.png
 og:image: /sims/decision-consequence-explorer/decision-consequence-explorer.png
 twitter:image: /sims/decision-consequence-explorer/decision-consequence-explorer.png
 social:

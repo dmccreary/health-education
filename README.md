@@ -57,11 +57,22 @@ mkdocs serve
 
 Open your browser to `http://localhost:8000`.
 
-### Deploy to GitHub Pages
+This book also builds with [Zensical](https://zensical.org), the Rust-based
+successor to MkDocs from the Material team, which reads the same
+`mkdocs.yml`:
 
 ```bash
-mkdocs gh-deploy
+pip install zensical
+zensical build
+zensical serve
 ```
+
+### Deploy to GitHub Pages
+
+Deployment is automatic: pushing to `main` triggers the
+`.github/workflows/docs.yml` GitHub Actions workflow, which runs `zensical
+build --clean` and publishes the result to GitHub Pages. There is no manual
+`mkdocs gh-deploy` step anymore.
 
 ## Repository Structure
 

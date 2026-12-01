@@ -1,7 +1,7 @@
 ---
 title: Food Safety Habit Checklist
 description: Students recall safe practices for handling food by checking off food safety habits shown in short kitchen scenes.
-image: /sims/food-safety-checklist/food-safety-checklist.png
+image: sims/food-safety-checklist/food-safety-checklist.png
 og:image: /sims/food-safety-checklist/food-safety-checklist.png
 twitter:image: /sims/food-safety-checklist/food-safety-checklist.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Forms of Unfair Treatment Explorer
 description: Students classify realistic middle-school scenarios into direct, subtle, or institutional unfair treatment, building a shared vocabulary for recognizing unfairness in its different forms.
-image: /sims/forms-of-unfair-treatment-explorer/forms-of-unfair-treatment-explorer.png
+image: sims/forms-of-unfair-treatment-explorer/forms-of-unfair-treatment-explorer.png
 og:image: /sims/forms-of-unfair-treatment-explorer/forms-of-unfair-treatment-explorer.png
 twitter:image: /sims/forms-of-unfair-treatment-explorer/forms-of-unfair-treatment-explorer.png
 social:

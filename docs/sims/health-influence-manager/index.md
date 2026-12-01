@@ -1,7 +1,7 @@
 ---
 title: Health Influence Manager
 description: Students identify strategies and resources that can manage a given health-behavior influence, matching influence cards to the strategy cards that address them.
-image: /sims/health-influence-manager/health-influence-manager.png
+image: sims/health-influence-manager/health-influence-manager.png
 og:image: /sims/health-influence-manager/health-influence-manager.png
 twitter:image: /sims/health-influence-manager/health-influence-manager.png
 social:

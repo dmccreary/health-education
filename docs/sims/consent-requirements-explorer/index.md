@@ -1,7 +1,7 @@
 ---
 title: The Five Requirements of Consent
 description: Students classify short example statements as meeting
-image: /sims/consent-requirements-explorer/consent-requirements-explorer.png
+image: sims/consent-requirements-explorer/consent-requirements-explorer.png
 og:image: /sims/consent-requirements-explorer/consent-requirements-explorer.png
 twitter:image: /sims/consent-requirements-explorer/consent-requirements-explorer.png
 social:

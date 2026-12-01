@@ -1,7 +1,7 @@
 ---
 title: Cultural Lenses on Respect and Boundaries
 description: Students analyze how individualist and collectivist orientations, and specific cultural concepts (reciprocity, filial respect, respeto), frame boundary-setting differently while protecting the same underlying need.
-image: /sims/cultural-lenses-respect-boundaries/cultural-lenses-respect-boundaries.png
+image: sims/cultural-lenses-respect-boundaries/cultural-lenses-respect-boundaries.png
 og:image: /sims/cultural-lenses-respect-boundaries/cultural-lenses-respect-boundaries.png
 twitter:image: /sims/cultural-lenses-respect-boundaries/cultural-lenses-respect-boundaries.png
 social:

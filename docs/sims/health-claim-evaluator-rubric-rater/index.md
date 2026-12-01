@@ -1,7 +1,7 @@
 ---
 title: Health Claim Evaluator Rubric Rater
 description: Students assess and judge six realistic health claims (three from government/institutional sources, three from unverified social-media or influencer posts) against the five-question rubric, justifying a final validity verdict for each.
-image: /sims/health-claim-evaluator-rubric-rater/health-claim-evaluator-rubric-rater.png
+image: sims/health-claim-evaluator-rubric-rater/health-claim-evaluator-rubric-rater.png
 og:image: /sims/health-claim-evaluator-rubric-rater/health-claim-evaluator-rubric-rater.png
 twitter:image: /sims/health-claim-evaluator-rubric-rater/health-claim-evaluator-rubric-rater.png
 social:

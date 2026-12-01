@@ -1,7 +1,7 @@
 ---
 title: Cooling Down a Big Feeling
 description: Students explain how a calming strategy lowers a strong emotion over time by stepping through a "feelings thermometer" scenario.
-image: /sims/managing-strong-emotions-cooldown/managing-strong-emotions-cooldown.png
+image: sims/managing-strong-emotions-cooldown/managing-strong-emotions-cooldown.png
 og:image: /sims/managing-strong-emotions-cooldown/managing-strong-emotions-cooldown.png
 twitter:image: /sims/managing-strong-emotions-cooldown/managing-strong-emotions-cooldown.png
 social:

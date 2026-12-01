@@ -1,7 +1,7 @@
 ---
 title: Ask for Help With a Choice — Practice Scenarios
 description: Students demonstrate asking for help from others in making safe, health-promoting choices by selecting an appropriate help-seeking phrase in response to everyday decision scenarios, matching the Grade 1 benchmark on ways to ask for help in making safe, health-promoting choices.
-image: /sims/ask-for-help-with-a-choice-practice-scenarios/ask-for-help-with-a-choice-practice-scenarios.png
+image: sims/ask-for-help-with-a-choice-practice-scenarios/ask-for-help-with-a-choice-practice-scenarios.png
 og:image: /sims/ask-for-help-with-a-choice-practice-scenarios/ask-for-help-with-a-choice-practice-scenarios.png
 twitter:image: /sims/ask-for-help-with-a-choice-practice-scenarios/ask-for-help-with-a-choice-practice-scenarios.png
 social:

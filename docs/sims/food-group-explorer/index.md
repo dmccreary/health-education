@@ -1,7 +1,7 @@
 ---
 title: Food Group Explorer
 description: Students explain which food group a given food belongs to and summarize what job that food group does in the body, moving beyond simple naming toward reasoning about purpose.
-image: /sims/food-group-explorer/food-group-explorer.png
+image: sims/food-group-explorer/food-group-explorer.png
 og:image: /sims/food-group-explorer/food-group-explorer.png
 twitter:image: /sims/food-group-explorer/food-group-explorer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Health Resource Accessibility Checklist
 description: Evaluate a given health resource scenario against six
-image: /sims/health-resource-accessibility-checklist/health-resource-accessibility-checklist.png
+image: sims/health-resource-accessibility-checklist/health-resource-accessibility-checklist.png
 og:image: /sims/health-resource-accessibility-checklist/health-resource-accessibility-checklist.png
 twitter:image: /sims/health-resource-accessibility-checklist/health-resource-accessibility-checklist.png
 social:

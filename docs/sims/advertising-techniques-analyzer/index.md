@@ -1,7 +1,7 @@
 ---
 title: Advertising Techniques Analyzer
 description: Students examine and deconstruct a set of realistic, text-described advertising scenarios to identify which documented targeting or persuasion technique (youth-appealing flavors/design, community targeting, association imagery, sponsorship/cultural presence) each one uses.
-image: /sims/advertising-techniques-analyzer/advertising-techniques-analyzer.png
+image: sims/advertising-techniques-analyzer/advertising-techniques-analyzer.png
 og:image: /sims/advertising-techniques-analyzer/advertising-techniques-analyzer.png
 twitter:image: /sims/advertising-techniques-analyzer/advertising-techniques-analyzer.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Health Message Design Studio
 description: Students design a fact-supported health message by selecting a topic, audience, and format, then composing the message using the five design principles (audience-first opening, cited facts, matched tone/format, clear call to action, no unsupported scare tactics).
-image: /sims/health-message-design-studio/health-message-design-studio.png
+image: sims/health-message-design-studio/health-message-design-studio.png
 og:image: /sims/health-message-design-studio/health-message-design-studio.png
 twitter:image: /sims/health-message-design-studio/health-message-design-studio.png
 social:

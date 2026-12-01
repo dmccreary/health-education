@@ -1,7 +1,7 @@
 ---
 title: Boundary-Setting Script Builder
 description: Students apply the three-part boundary-setting structure (name the limit, state it directly, restate if needed) by building a short response script for realistic scenarios.
-image: /sims/boundary-setting-script-builder/boundary-setting-script-builder.png
+image: sims/boundary-setting-script-builder/boundary-setting-script-builder.png
 og:image: /sims/boundary-setting-script-builder/boundary-setting-script-builder.png
 twitter:image: /sims/boundary-setting-script-builder/boundary-setting-script-builder.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Finish the Sentence — Communication Practice
 description: Students demonstrate communicating thoughts, feelings, wants, and needs in healthy ways by completing simple sentence-starter scenarios with the best available response.
-image: /sims/communication-sentence-builder/communication-sentence-builder.png
+image: sims/communication-sentence-builder/communication-sentence-builder.png
 og:image: /sims/communication-sentence-builder/communication-sentence-builder.png
 twitter:image: /sims/communication-sentence-builder/communication-sentence-builder.png
 social:

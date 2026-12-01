@@ -1,7 +1,7 @@
 ---
 title: Allergic Reaction Response Workflow
 description: Students apply the correct sequence of actions for responding to a mild versus a severe allergic reaction.
-image: /sims/allergic-reaction-response-workflow/allergic-reaction-response-workflow.png
+image: sims/allergic-reaction-response-workflow/allergic-reaction-response-workflow.png
 og:image: /sims/allergic-reaction-response-workflow/allergic-reaction-response-workflow.png
 twitter:image: /sims/allergic-reaction-response-workflow/allergic-reaction-response-workflow.png
 social:

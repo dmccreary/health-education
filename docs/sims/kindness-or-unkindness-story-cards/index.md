@@ -1,7 +1,7 @@
 ---
 title: Kindness or Unkindness? Story Cards
 description: Students classify short story scenes as kindness or unkindness and explain how each action affects the way the other person feels, and how belonging is strengthened or weakened.
-image: /sims/kindness-or-unkindness-story-cards/kindness-or-unkindness-story-cards.png
+image: sims/kindness-or-unkindness-story-cards/kindness-or-unkindness-story-cards.png
 og:image: /sims/kindness-or-unkindness-story-cards/kindness-or-unkindness-story-cards.png
 twitter:image: /sims/kindness-or-unkindness-story-cards/kindness-or-unkindness-story-cards.png
 social:

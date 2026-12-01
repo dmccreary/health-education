@@ -1,7 +1,7 @@
 ---
 title: Emotion Weather Map
 description: Students distinguish between a specific emotional trigger and a broader ongoing situation, and analyze how both combine to influence a person's reaction.
-image: /sims/emotion-weather-map/emotion-weather-map.png
+image: sims/emotion-weather-map/emotion-weather-map.png
 og:image: /sims/emotion-weather-map/emotion-weather-map.png
 twitter:image: /sims/emotion-weather-map/emotion-weather-map.png
 social:

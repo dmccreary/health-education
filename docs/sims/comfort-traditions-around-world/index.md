@@ -1,7 +1,7 @@
 ---
 title: Comfort Traditions Around the World
 description: Students describe several different cultural and family practices used to offer comfort and support, recognizing that many caring approaches exist and all are respected.
-image: /sims/comfort-traditions-around-world/comfort-traditions-around-world.png
+image: sims/comfort-traditions-around-world/comfort-traditions-around-world.png
 og:image: /sims/comfort-traditions-around-world/comfort-traditions-around-world.png
 twitter:image: /sims/comfort-traditions-around-world/comfort-traditions-around-world.png
 social:

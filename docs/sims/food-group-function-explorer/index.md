@@ -1,7 +1,7 @@
 ---
 title: What Each Food Group Does
 description: Students explain what each food group does for the body by clicking on a food group icon and seeing its job and example foods.
-image: /sims/food-group-function-explorer/food-group-function-explorer.png
+image: sims/food-group-function-explorer/food-group-function-explorer.png
 og:image: /sims/food-group-function-explorer/food-group-function-explorer.png
 twitter:image: /sims/food-group-function-explorer/food-group-function-explorer.png
 social:

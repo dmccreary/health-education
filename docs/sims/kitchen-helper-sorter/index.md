@@ -1,7 +1,7 @@
 ---
 title: Kitchen Helper Sorting Game
 description: Students classify kitchen tasks as "safe for me to help with" or "grown-up-only job," and explain why each grown-up-only job needs an adult.
-image: /sims/kitchen-helper-sorter/kitchen-helper-sorter.png
+image: sims/kitchen-helper-sorter/kitchen-helper-sorter.png
 og:image: /sims/kitchen-helper-sorter/kitchen-helper-sorter.png
 twitter:image: /sims/kitchen-helper-sorter/kitchen-helper-sorter.png
 social:

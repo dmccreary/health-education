@@ -1,7 +1,7 @@
 ---
 title: Choice and Wellbeing Explorer
 description: Students explain how everyday personal choices affect mental and emotional wellbeing by adjusting sliders for common daily choices and observing a simple wellbeing meter respond.
-image: /sims/choice-and-wellbeing-explorer/choice-and-wellbeing-explorer.png
+image: sims/choice-and-wellbeing-explorer/choice-and-wellbeing-explorer.png
 og:image: /sims/choice-and-wellbeing-explorer/choice-and-wellbeing-explorer.png
 twitter:image: /sims/choice-and-wellbeing-explorer/choice-and-wellbeing-explorer.png
 social:

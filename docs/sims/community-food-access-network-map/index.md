@@ -1,7 +1,7 @@
 ---
 title: Community Food Access Network Map
 description: Students analyze a sample neighborhood map to differentiate food desert conditions from areas served by community food access initiatives, and examine which initiative types address which gaps.
-image: /sims/community-food-access-network-map/community-food-access-network-map.png
+image: sims/community-food-access-network-map/community-food-access-network-map.png
 og:image: /sims/community-food-access-network-map/community-food-access-network-map.png
 twitter:image: /sims/community-food-access-network-map/community-food-access-network-map.png
 social:

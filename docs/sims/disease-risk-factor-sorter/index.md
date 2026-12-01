@@ -1,7 +1,7 @@
 ---
 title: Disease Risk Factor Sorter
 description: Students differentiate and classify a mixed set of
-image: /sims/disease-risk-factor-sorter/disease-risk-factor-sorter.png
+image: sims/disease-risk-factor-sorter/disease-risk-factor-sorter.png
 og:image: /sims/disease-risk-factor-sorter/disease-risk-factor-sorter.png
 twitter:image: /sims/disease-risk-factor-sorter/disease-risk-factor-sorter.png
 social:

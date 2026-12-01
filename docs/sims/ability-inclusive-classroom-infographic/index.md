@@ -1,7 +1,7 @@
 ---
 title: Ability-Inclusive Classroom Infographic
 description: Students explain how everyday classroom tools and adjustments support classmates with different abilities, recognizing that these tools are ordinary, not special treatment.
-image: /sims/ability-inclusive-classroom-infographic/ability-inclusive-classroom-infographic.png
+image: sims/ability-inclusive-classroom-infographic/ability-inclusive-classroom-infographic.png
 og:image: /sims/ability-inclusive-classroom-infographic/ability-inclusive-classroom-infographic.png
 twitter:image: /sims/ability-inclusive-classroom-infographic/ability-inclusive-classroom-infographic.png
 social:

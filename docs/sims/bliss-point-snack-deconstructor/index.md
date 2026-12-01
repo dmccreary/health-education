@@ -1,7 +1,7 @@
 ---
 title: Bliss Point Snack Deconstructor
 description: Students analyze the sugar, sodium, and fat content of common snack foods to recognize the engineered combination pattern often called the "bliss point."
-image: /sims/bliss-point-snack-deconstructor/bliss-point-snack-deconstructor.png
+image: sims/bliss-point-snack-deconstructor/bliss-point-snack-deconstructor.png
 og:image: /sims/bliss-point-snack-deconstructor/bliss-point-snack-deconstructor.png
 twitter:image: /sims/bliss-point-snack-deconstructor/bliss-point-snack-deconstructor.png
 social:

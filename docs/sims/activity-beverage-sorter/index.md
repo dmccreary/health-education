@@ -1,7 +1,7 @@
 ---
 title: Choose the Right Drink
 description: Students apply knowledge of beverages for physical activity by matching drink choices to activity scenarios (recess, long practice, after activity, everyday).
-image: /sims/activity-beverage-sorter/activity-beverage-sorter.png
+image: sims/activity-beverage-sorter/activity-beverage-sorter.png
 og:image: /sims/activity-beverage-sorter/activity-beverage-sorter.png
 twitter:image: /sims/activity-beverage-sorter/activity-beverage-sorter.png
 social:

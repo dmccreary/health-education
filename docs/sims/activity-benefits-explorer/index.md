@@ -1,7 +1,7 @@
 ---
 title: How Moving Your Body Helps You
 description: Students explain the benefits of regular physical activity for the body, mood, and learning by exploring a labeled figure and matching activities to the benefits they produce.
-image: /sims/activity-benefits-explorer/activity-benefits-explorer.png
+image: sims/activity-benefits-explorer/activity-benefits-explorer.png
 og:image: /sims/activity-benefits-explorer/activity-benefits-explorer.png
 twitter:image: /sims/activity-benefits-explorer/activity-benefits-explorer.png
 social:

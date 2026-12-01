@@ -1,7 +1,7 @@
 ---
 title: Germ-Stopping Action Sorter
 description: Students evaluate short scenario cards showing a student's action and judge whether the action helps stop germs from spreading or could let germs spread, then rank a short list of actions from most to least helpful.
-image: /sims/germ-stopping-action-sorter/germ-stopping-action-sorter.png
+image: sims/germ-stopping-action-sorter/germ-stopping-action-sorter.png
 og:image: /sims/germ-stopping-action-sorter/germ-stopping-action-sorter.png
 twitter:image: /sims/germ-stopping-action-sorter/germ-stopping-action-sorter.png
 social:

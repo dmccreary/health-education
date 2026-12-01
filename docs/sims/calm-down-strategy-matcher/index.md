@@ -1,7 +1,7 @@
 ---
 title: Calm-Down Strategy Matcher
 description: Students match a described emotional scenario to an appropriate restorative self-management strategy and see why it is a good fit.
-image: /sims/calm-down-strategy-matcher/calm-down-strategy-matcher.png
+image: sims/calm-down-strategy-matcher/calm-down-strategy-matcher.png
 og:image: /sims/calm-down-strategy-matcher/calm-down-strategy-matcher.png
 twitter:image: /sims/calm-down-strategy-matcher/calm-down-strategy-matcher.png
 social:

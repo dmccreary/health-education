@@ -1,7 +1,7 @@
 ---
 title: My Body's Signals
 description: Students identify body signals that mean "I'm hungry," "I'm thirsty," or "I feel fine," matching a picture of a child showing a signal to the correct feeling label.
-image: /sims/body-signals-check/body-signals-check.png
+image: sims/body-signals-check/body-signals-check.png
 og:image: /sims/body-signals-check/body-signals-check.png
 twitter:image: /sims/body-signals-check/body-signals-check.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Marketing Claims Fact-Checker
 description: Students evaluate real marketing claims against actual label data to judge whether each claim is misleading, technically true but incomplete, or genuinely informative.
-image: /sims/marketing-claims-fact-checker/marketing-claims-fact-checker.png
+image: sims/marketing-claims-fact-checker/marketing-claims-fact-checker.png
 og:image: /sims/marketing-claims-fact-checker/marketing-claims-fact-checker.png
 twitter:image: /sims/marketing-claims-fact-checker/marketing-claims-fact-checker.png
 social:

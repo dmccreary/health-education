@@ -1,7 +1,7 @@
 ---
 title: Germ Spread Pathway Explorer
 description: Students identify and explain the five common pathways germs use to spread between people, surfaces, and hosts.
-image: /sims/germ-spread-pathway-explorer/germ-spread-pathway-explorer.png
+image: sims/germ-spread-pathway-explorer/germ-spread-pathway-explorer.png
 og:image: /sims/germ-spread-pathway-explorer/germ-spread-pathway-explorer.png
 twitter:image: /sims/germ-spread-pathway-explorer/germ-spread-pathway-explorer.png
 social:

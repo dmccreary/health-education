@@ -1,7 +1,7 @@
 ---
 title: Body Safety Rules Interactive Guide
 description: Students explain the three core body-safety rules (my body belongs to me, I can say no, I always tell a trusted adult) by exploring a calm, simple interactive guide.
-image: /sims/body-safety-rules-interactive-guide/body-safety-rules-interactive-guide.png
+image: sims/body-safety-rules-interactive-guide/body-safety-rules-interactive-guide.png
 og:image: /sims/body-safety-rules-interactive-guide/body-safety-rules-interactive-guide.png
 twitter:image: /sims/body-safety-rules-interactive-guide/body-safety-rules-interactive-guide.png
 social:

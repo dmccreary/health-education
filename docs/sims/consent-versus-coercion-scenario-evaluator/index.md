@@ -1,7 +1,7 @@
 ---
 title: Consent Versus Coercion Scenario Evaluator
 description: Students evaluate short scenarios and judge whether the outcome reflects genuine consent or coercion, justifying their reasoning.
-image: /sims/consent-versus-coercion-scenario-evaluator/consent-versus-coercion-scenario-evaluator.png
+image: sims/consent-versus-coercion-scenario-evaluator/consent-versus-coercion-scenario-evaluator.png
 og:image: /sims/consent-versus-coercion-scenario-evaluator/consent-versus-coercion-scenario-evaluator.png
 twitter:image: /sims/consent-versus-coercion-scenario-evaluator/consent-versus-coercion-scenario-evaluator.png
 social:
